@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriExport - Indian Agricultural Export Insights</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a6c3e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='32' font-weight='700' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>AgriExport</h1>
+    <nav>
+      <a href="#hero">Overview</a>
+      <a href="#stats">Stats</a>
+      <a href="#products">Explorer</a>
+      <a href="#odopMapSection">ODOP Map</a>
+      <a href="#graphs">Charts</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Indian Agricultural Export Intelligence</h2>
+      <p>Explore multi-year APEDA exports across USD, INR Crore, and tonnage (MT) with HS codes, India ODOP origin clusters, side-by-side benchmarking, and compliance launchpads.</p>
+    </div>
+  </section>
+
+  <div class="data-status-bar" role="status" aria-live="polite">
+    <div class="data-status-inner">
+      <div class="data-meta-group">
+        <span class="meta-item">
+          <strong>Source:</strong>
+          <a id="metaSource" href="https://agriexchange.apeda.gov.in/India/ExportSummery/Index" target="_blank" rel="noopener noreferrer">
+            APEDA AgriExchange
+          </a>
+        </span>
+        <span class="meta-divider" aria-hidden="true">|</span>
+        <span class="meta-item">
+          <strong>Last Updated:</strong>
+          <span id="metaUpdated">Checking...</span>
+        </span>
+        <span class="meta-divider" aria-hidden="true">|</span>
+        <span class="meta-item">
+          <strong>FX Rate:</strong>
+          <span id="metaFxRate">₹85.50/$</span>
+        </span>
+      </div>
+      <span id="fallbackBadge" class="status-badge status-badge--warn" hidden>
+        Fallback Dataset Active — Live APEDA data unavailable
+      </span>
+    </div>
+  </div>
+
+  <section id="stats">
+    <h2>Export Statistics</h2>
+    <div class="stats">
+      <div class="card stat-card">
+        <h3 id="totalExportLabel">Total Exports</h3>
+        <p class="counter" id="totalExport">$0</p>
+      </div>
+
+      <div class="card stat-card">
+        <h3>Top Exported Product</h3>
+        <p class="stat-value" id="topProduct">Loading...</p>
+      </div>
+
+      <div class="card stat-card">
+        <h3>Top Export Destination</h3>
+        <p class="stat-value" id="topDestination">Loading...</p>
+      </div>
+
+      <div class="card stat-card">
+        <h3>Fastest Growing (&ge;$50M Base)</h3>
+        <p class="stat-value" id="fastestGrowing">Loading...</p>
+        <p class="stat-sub" id="fastestGrowingDelta"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2>Commodity Explorer</h2>
+
+    <div class="explorer-bar" role="region" aria-label="Search, unit toggle, and filter commodities">
+      <div class="explorer-controls">
+        <div class="control-group control-group--search">
+          <label for="searchInput">Search Commodity, HS Code, State or GI</label>
+          <div class="search-bar">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Try '1006', 'Rajasthan', 'Nashik', 'Alphonso', or 'Saudi'..."
+              autocomplete="off"
+            />
+            <button id="searchBtn" type="button">Search</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sortFilter">Sort By</label>
+          <select id="sortFilter">
+            <option value="value-desc">Value: High to Low</option>
+            <option value="value-asc">Value: Low to High</option>
+            <option value="qty-desc">Volume (MT): High to Low</option>
+            <option value="yoy-desc">YoY Growth: High to Low</option>
+            <option value="unit-desc">Unit Value: High to Low</option>
+            <option value="hs-asc">HS Code: Ascending</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="yearFilter">Financial Year</label>
+          <select id="yearFilter"></select>
+        </div>
+
+        <div class="control-group control-group--action">
+          <button id="applyFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </div>
+
+      <div class="explorer-toolbar">
+        <div class="toolbar-left">
+          <p id="resultCount" class="result-count">Loading commodities...</p>
+          <div id="activeFilterChips" class="filter-chips" aria-label="Active filters"></div>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="segmented-control" id="unitToggle" role="group" aria-label="Display unit">
+            <button type="button" class="seg-btn is-active" data-unit="usd" aria-pressed="true">USD ($)</button>
+            <button type="button" class="seg-btn" data-unit="inr" aria-pressed="false">INR (₹ Cr)</button>
+            <button type="button" class="seg-btn" data-unit="mt" aria-pressed="false">Volume (MT)</button>
+          </div>
+
+          <div class="segmented-control" id="viewToggle" role="group" aria-label="Layout view">
+            <button type="button" class="seg-btn is-active" data-view="cards" aria-pressed="true">Cards</button>
+            <button type="button" class="seg-btn" data-view="table" aria-pressed="false">Table</button>
+          </div>
+
+          <button id="shareViewBtn" type="button" class="btn-outline">Share View</button>
+          <button id="exportCsvBtn" type="button" class="btn-export">Export CSV</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="products" id="productList"></div>
+
+    <div class="table-card" id="tableViewWrapper" hidden>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead id="productTableHead">
+            <tr>
+              <th scope="col" class="col-compare">Compare</th>
+              <th scope="col"><button type="button" class="th-sort" data-sort-col="name">Commodity <span class="sort-icon"></span></button></th>
+              <th scope="col"><button type="button" class="th-sort" data-sort-col="hs">HS-4 <span class="sort-icon"></span></button></th>
+              <th scope="col" class="num"><button type="button" class="th-sort" data-sort-col="value" id="thPrimaryMetric">Export Value (USD) <span class="sort-icon"></span></button></th>
+              <th scope="col" class="num"><button type="button" class="th-sort" data-sort-col="qty">Volume (MT) <span class="sort-icon"></span></button></th>
+              <th scope="col" class="num"><button type="button" class="th-sort" data-sort-col="unit" id="thUnitMetric">Unit Value ($/MT) <span class="sort-icon"></span></button></th>
+              <th scope="col" class="num"><button type="button" class="th-sort" data-sort-col="yoy">YoY % <span class="sort-icon"></span></button></th>
+              <th scope="col" class="num"><button type="button" class="th-sort" data-sort-col="share">Share % <span class="sort-icon"></span></button></th>
+              <th scope="col">Top Market</th>
+            </tr>
+          </thead>
+          <tbody id="productTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Side-by-Side Commodity Comparison Studio -->
+  <section id="compareSection" class="compare-section" hidden>
+    <div class="compare-header">
+      <div>
+        <h2>Commodity Comparison Studio</h2>
+        <p id="compareSubtitle" class="compare-subtitle">Select up to 3 commodities to compare side-by-side.</p>
+      </div>
+      <button id="compareClearBtn" type="button" class="btn-outline">Clear Comparison</button>
+    </div>
+
+    <div class="compare-card">
+      <h3>Multi-Year Export Trajectory</h3>
+      <div class="chart-wrapper chart-wrapper--compare">
+        <canvas id="compareChart"></canvas>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <div class="table-scroll">
+        <table class="data-table compare-table">
+          <tbody id="compareMatrixBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive India ODOP Origin Map -->
+  <section id="odopMapSection">
+    <h2>India ODOP Origin Map</h2>
+    <p class="section-hint">Click any state tile to inspect its flagship APEDA export commodities, ODOP district hubs, and GI spotlights.</p>
+
+    <div class="odop-map-layout">
+      <div class="odop-map-canvas-card">
+        <div class="map-legend" aria-label="Commodity count legend">
+          <span class="legend-label">Linked APEDA Items:</span>
+          <span class="legend-swatch legend-swatch--0">0</span>
+          <span class="legend-swatch legend-swatch--1">1–3</span>
+          <span class="legend-swatch legend-swatch--2">4–7</span>
+          <span class="legend-swatch legend-swatch--3">8–12</span>
+          <span class="legend-swatch legend-swatch--4">13+</span>
+        </div>
+        <svg
+          id="indiaOdopSvg"
+          class="india-odop-svg"
+          viewBox="0 0 568 494"
+          role="img"
+          aria-label="Interactive India state grid map showing linked APEDA agricultural export commodities"
+        ></svg>
+      </div>
+
+      <div class="odop-spotlight-card" aria-live="polite">
+        <div class="spotlight-header">
+          <div>
+            <span class="spotlight-kicker">State Origin Spotlight</span>
+            <h3 id="mapStateTitle">Maharashtra</h3>
+            <p id="mapStateMeta" class="spotlight-meta">Loading state export profile...</p>
+          </div>
+          <div class="spotlight-actions">
+            <button id="mapFilterStateBtn" type="button" class="btn-primary-sm">Filter Explorer</button>
+            <button id="mapClearStateBtn" type="button" class="btn-outline-sm" hidden>Clear</button>
+          </div>
+        </div>
+
+        <div class="spotlight-block">
+          <h4>Top Linked APEDA Commodities</h4>
+          <div id="mapStateCommodities" class="spotlight-commodity-list"></div>
+        </div>
+
+        <div class="spotlight-block">
+          <h4>Flagship ODOP District Clusters</h4>
+          <div id="mapStateDistricts" class="pill-wrap"></div>
+        </div>
+
+        <div class="spotlight-block">
+          <h4>GI Spotlights on Linked Exports</h4>
+          <div id="mapStateGiTags" class="pill-wrap"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="graphs">
+    <h2>Export Data Visualizations</h2>
+    <p class="section-hint">Interactive cross-filtering: click any financial-year point, category slice, or country bar to filter the Commodity Explorer above.</p>
+
+    <div class="graph-section">
+      <h3 id="exportChartTitle">Yearly Export Comparison (USD)</h3>
+      <div class="chart-wrapper">
+        <canvas id="exportChart"></canvas>
+      </div>
+    </div>
+
+    <div class="graph-section">
+      <h3 id="categoryChartTitle">Category Contribution (%)</h3>
+      <div class="chart-wrapper chart-wrapper--pie">
+        <canvas id="categoryPieChart"></canvas>
+      </div>
+    </div>
+
+    <div class="graph-section">
+      <h3 id="countryChartTitle">Top Importing Countries (USD)</h3>
+      <div class="chart-wrapper">
+        <canvas id="countryBarChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About AgriExport</h2>
+    <p class="about-copy">
+      AgriExport provides fast, structured access to Indian agricultural export intelligence for students,
+      exporters, researchers, and policymakers. Multi-year commodity volumes, USD and INR Crore valuations,
+      and destination breakdowns are refreshed automatically from APEDA AgriExchange and paired with curated
+      ITC (HS) codes, ODOP production clusters, GI spotlights, and compliance launchpads.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Data Requests &amp; Feedback</h2>
+    <p class="section-hint">Spot a missing HS line, need a specific state cluster, or want another Indian export board (Spices Board, Tea Board, MPEDA) added? Send a structured request below.</p>
+    <form id="contactForm">
+      <select id="inquiryType" aria-label="Request Type">
+        <option value="Commodity / Export Board Request">Request Missing Commodity or Export Board</option>
+        <option value="Data Discrepancy Report">Report Data Discrepancy</option>
+        <option value="Research / EXIM Inquiry">Research or EXIM Inquiry</option>
+      </select>
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea rows="4" id="message" placeholder="Describe the commodity, HS code, or question..." required></textarea>
+      <div class="form-actions">
+        <button type="submit">Open Email Draft</button>
+        <button type="button" id="copyInquiryBtn" class="btn-outline-form">Copy Request Summary</button>
+      </div>
+    </form>
+    <p id="contactStatus"></p>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="footerYear">2026</span> AgriExport. Data sourced from APEDA AgriExchange / DGCI&amp;S.</p>
+  </footer>
+
+  <!-- Sticky Bottom Comparison Tray -->
+  <div id="compareTray" class="compare-tray" hidden role="region" aria-label="Selected commodities for comparison">
+    <div class="compare-tray-inner">
+      <div class="compare-tray-left">
+        <span class="tray-label">Compare (max 3):</span>
+        <div id="compareTrayChips" class="tray-chips"></div>
+      </div>
+      <div class="compare-tray-actions">
+        <button id="compareJumpBtn" type="button" class="btn-primary-sm">View Comparison</button>
+        <button id="compareTrayClearBtn" type="button" class="btn-outline-sm">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Product Intelligence Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside
+    id="intelDrawer"
+    class="intel-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div class="drawer-title-block">
+        <div class="drawer-badges-top">
+          <span id="drawerCategory" class="category-pill">Category</span>
+          <span id="drawerHsBadge" class="hs-pill">HS —</span>
+          <button id="drawerCopyHsBtn" type="button" class="copy-hs-btn">Copy HS</button>
+        </div>
+        <h2 id="drawerTitle">Commodity Name</h2>
+        <p id="drawerSeason" class="drawer-season"></p>
+      </div>
+      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Close commodity details">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <p id="drawerSummary" class="drawer-summary"></p>
+
+      <div id="drawerMetrics" class="drawer-metrics-grid"></div>
+
+      <div class="drawer-block">
+        <h3 id="drawerSparklineTitle">3-Year Export Trend</h3>
+        <div class="sparkline-wrapper">
+          <canvas id="drawerSparkline"></canvas>
+        </div>
+      </div>
+
+      <div class="drawer-block">
+        <h3>Top Importing Destinations</h3>
+        <div id="drawerDestinations" class="dest-list"></div>
+      </div>
+
+      <div class="drawer-block">
+        <h3>ODOP Origin &amp; Producing States</h3>
+        <p class="drawer-micro-hint">Click any state pill to filter all commodities sourced from that state.</p>
+        <div id="drawerStates" class="pill-wrap"></div>
+        <h4 class="drawer-subheading">Flagship ODOP District Clusters</h4>
+        <div id="drawerDistricts" class="pill-wrap"></div>
+      </div>
+
+      <div id="drawerGiSection" class="drawer-block" hidden>
+        <h3>Geographical Indication (GI) Spotlight</h3>
+        <div id="drawerGiTags" class="pill-wrap"></div>
+      </div>
+
+      <div class="drawer-block drawer-block--compliance">
+        <h3>ITC (HS), SPS &amp; RoDTEP Compliance Launchpad</h3>
+        <div class="compliance-hs-row">
+          <span class="compliance-label">Sample 6/8-Digit HS Lines:</span>
+          <div id="drawerHs6Tags" class="pill-wrap"></div>
+        </div>
+        <div class="compliance-note">
+          <strong>SPS &amp; Quality Watchout:</strong>
+          <p id="drawerSpsNote"></p>
+        </div>
+        <div class="compliance-note">
+          <strong>RoDTEP &amp; Export Policy:</strong>
+          <p id="drawerRodtepNote"></p>
+        </div>
+        <div class="drawer-actions">
+          <a id="drawerItpLink" href="https://www.indiantradeportal.in/" target="_blank" rel="noopener noreferrer" class="btn-primary-link">
+            Open Indian Trade Portal &nearr;
+          </a>
+          <a id="drawerApedaLink" href="https://agriexchange.apeda.gov.in/" target="_blank" rel="noopener noreferrer" class="btn-secondary-link">
+            APEDA AgriExchange &nearr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

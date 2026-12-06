@@ -1,0 +1,1584 @@
+{
+  "version": 2,
+  "commodities": [
+    {
+      "key": "non basmati rice",
+      "aliases": [
+        "non-basmati rice",
+        "other rice"
+      ],
+      "hs4": "1006",
+      "hs6Examples": [
+        "100630",
+        "100640"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Chhattisgarh",
+        "West Bengal",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Kakinada (AP)",
+        "Dhamtari (CG)",
+        "Purba Bardhaman (WB)"
+      ],
+      "giTags": [
+        "Gobindobhog Rice",
+        "Kala Namak Rice",
+        "Navara Rice"
+      ],
+      "peakSeason": "Oct–Mar",
+      "spsNote": "Phytosanitary certificate required; monitor moisture, broken-grain %, and importing-country pesticide MRLs.",
+      "rodtepNote": "Eligible under ITC(HS) 1006 subject to active DGFT export policy notifications.",
+      "summary": "India's largest agricultural export by physical tonnage, anchoring staple grain supply across West Africa, South Asia, and the Middle East."
+    },
+    {
+      "key": "basmati rice",
+      "aliases": [
+        "basmati"
+      ],
+      "hs4": "1006",
+      "hs6Examples": [
+        "10063020"
+      ],
+      "topStates": [
+        "Punjab",
+        "Haryana",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "Himachal Pradesh"
+      ],
+      "odopDistricts": [
+        "Karnal (HR)",
+        "Amritsar (PB)",
+        "Saharanpur (UP)"
+      ],
+      "giTags": [
+        "Basmati (7-State Indo-Gangetic GI)"
+      ],
+      "peakSeason": "Nov–Feb",
+      "spsNote": "Strict EU/UK MRL screening (Tricyclazole, Thiamethoxam) and APEDA Basmati export registration required.",
+      "rodtepNote": "Eligible under HS 10063020; verify current RoDTEP cap and MEP notifications on DGFT.",
+      "summary": "Premium extra-long-grain aromatic rice commanding India's highest cereal export realization across Saudi Arabia, Iran, Iraq, and Western retail markets."
+    },
+    {
+      "key": "buffalo meat",
+      "aliases": [
+        "frozen buffalo meat"
+      ],
+      "hs4": "0202",
+      "hs6Examples": [
+        "02023000"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Punjab",
+        "Telangana",
+        "Bihar"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Unnao (UP)",
+        "Aurangabad (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Mandatory APEDA-registered integrated abattoir, veterinary health certificate, Halal certification, and FMD-free protocols.",
+      "rodtepNote": "Eligible under HS 02023000 (boneless frozen bovine meat).",
+      "summary": "Export-grade boneless frozen buffalo meat processed in APEDA-approved plants, led by demand from Vietnam, Malaysia, Egypt, and Iraq."
+    },
+    {
+      "key": "miscellaneous preparations",
+      "aliases": [
+        "misc preparations",
+        "miscellaneous processed items"
+      ],
+      "hs4": "2106",
+      "hs6Examples": [
+        "210690"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Gujarat",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Pune (MH)",
+        "Ahmedabad (GJ)",
+        "Coimbatore (TN)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, nutritional & allergen labeling, and destination food-additive clearance required.",
+      "rodtepNote": "Eligible across most HS 210690 food preparation subheadings.",
+      "summary": "Value-added ready-to-eat culinary mixes, protein concentrates, and ethnic food preparations serving global retail and diaspora shelves."
+    },
+    {
+      "key": "cereal preparations",
+      "aliases": [
+        "cereal prep"
+      ],
+      "hs4": "1904",
+      "hs6Examples": [
+        "190410",
+        "190531",
+        "190590"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Gujarat",
+        "Punjab",
+        "Uttar Pradesh",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Indore (MP)",
+        "Vadodara (GJ)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI + HACCP/ISO 22000 plant compliance, shelf-life stability, and trans-fat/allergen disclosures.",
+      "rodtepNote": "Eligible under Chapter 19 (biscuits, malt extracts, pasta, and breakfast cereals).",
+      "summary": "Packaged biscuits, malt-based foods, pasta, and extruded cereal snacks generating steady high-margin FMCG export growth."
+    },
+    {
+      "key": "groundnuts",
+      "aliases": [
+        "groundnut",
+        "peanuts"
+      ],
+      "hs4": "1202",
+      "hs6Examples": [
+        "12024210",
+        "12024290"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Rajasthan",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Rajkot (GJ)",
+        "Junagadh (GJ)",
+        "Bikaner (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Mar",
+      "spsNote": "Strict aflatoxin testing via APEDA Peanut.Net accredited laboratories required for EU, ASEAN, and East Asian buyers.",
+      "rodtepNote": "Eligible under HS 120242 (shelled groundnuts).",
+      "summary": "Bold and Java variety shelled groundnuts exported across Indonesia, Vietnam, Philippines, and Malaysia for edible and oil markets."
+    },
+    {
+      "key": "processed vegetables",
+      "aliases": [
+        "processed vegetable",
+        "preserved vegetables"
+      ],
+      "hs4": "2005",
+      "hs6Examples": [
+        "200599",
+        "071220",
+        "200190"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Bhavnagar (GJ)",
+        "Nashik (MH)",
+        "Tumakuru (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA/FSSAI-approved processing units, microbiological clearance, and EU/US pesticide MRL compliance.",
+      "rodtepNote": "Eligible under Chapters 07 (dehydrated) and 20 (prepared/preserved vegetables).",
+      "summary": "Dehydrated onions, garlic flakes, canned vegetables, and frozen produce supplying global foodservice and seasoning manufacturers."
+    },
+    {
+      "key": "guargum",
+      "aliases": [
+        "guar gum"
+      ],
+      "hs4": "1302",
+      "hs6Examples": [
+        "13023230"
+      ],
+      "topStates": [
+        "Rajasthan",
+        "Haryana",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Jodhpur (RJ)",
+        "Bikaner (RJ)",
+        "Barmer (RJ)",
+        "Sri Ganganagar (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Mandatory Pentachlorophenol (PCP) and dioxin-free lab certification for EU and North American food-grade shipments.",
+      "rodtepNote": "Eligible under HS 13023230 (guar gum treated and pulverized).",
+      "summary": "Food-grade thickener and industrial hydrocolloid splits/powder where Rajasthan contributes over 75% of India's national production."
+    },
+    {
+      "key": "fresh onions",
+      "aliases": [
+        "onion",
+        "onions"
+      ],
+      "hs4": "0703",
+      "hs6Examples": [
+        "07031019"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Indore (MP)",
+        "Bhavnagar (GJ)"
+      ],
+      "giTags": [
+        "Alibag White Onion",
+        "Lasalgaon Onion Belt"
+      ],
+      "peakSeason": "Dec–May",
+      "spsNote": "Phytosanitary certificate and grading compliance; monitor periodic DGFT export duty or MEP notifications.",
+      "rodtepNote": "Check active DGFT notifications (policy status fluctuates with domestic buffer conditions).",
+      "summary": "India's flagship fresh vegetable export, anchored by Nashik's Lasalgaon mandi serving Bangladesh, Malaysia, UAE, and Sri Lanka."
+    },
+    {
+      "key": "fresh grapes",
+      "aliases": [
+        "grapes"
+      ],
+      "hs4": "0806",
+      "hs6Examples": [
+        "08061000"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Sangli (MH)",
+        "Vijayapura (KA)"
+      ],
+      "giTags": [
+        "Nashik Grapes"
+      ],
+      "peakSeason": "Jan–Apr",
+      "spsNote": "Mandatory APEDA GrapeNet farm-to-packhouse traceability and EU/UK MRL laboratory clearance.",
+      "rodtepNote": "Eligible under HS 08061000 (fresh table grapes).",
+      "summary": "Export-grade Thompson Seedless and Sharad table grapes shipped under cold-chain traceability to the Netherlands, UK, Russia, and UAE."
+    },
+    {
+      "key": "fresh mangoes",
+      "aliases": [
+        "mangoes",
+        "mango"
+      ],
+      "hs4": "0804",
+      "hs6Examples": [
+        "08045020"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Ratnagiri (MH)",
+        "Gir Somnath (GJ)",
+        "Lucknow (UP)",
+        "Chittoor (AP)"
+      ],
+      "giTags": [
+        "Ratnagiri Alphonso",
+        "Gir Kesar Mango",
+        "Malihabad Dussehri",
+        "Banganapalle Mango"
+      ],
+      "peakSeason": "Apr–Jul",
+      "spsNote": "APEDA MangoNet registration; Vapor Heat Treatment (VHT), hot-water dip, or irradiation mandatory for US/Japan/EU fruit-fly clearance.",
+      "rodtepNote": "Eligible under HS 08045020 (fresh mangoes).",
+      "summary": "High-realization seasonal fresh mangoes led by GI-tagged Alphonso, Kesar, and Banganapalle varieties across Gulf, UK, and US markets."
+    },
+    {
+      "key": "mango pulp",
+      "aliases": [
+        "mango puree"
+      ],
+      "hs4": "2007",
+      "hs6Examples": [
+        "20079910"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Chittoor (AP)",
+        "Krishnagiri (TN)",
+        "Ratnagiri (MH)"
+      ],
+      "giTags": [
+        "Ratnagiri Alphonso",
+        "Gir Kesar"
+      ],
+      "peakSeason": "May–Aug (aseptic shipped year-round)",
+      "spsNote": "Aseptic drum/can integrity, Brix and acidity tolerances, HACCP and FSSAI export certification.",
+      "rodtepNote": "Eligible under HS 20079910.",
+      "summary": "Aseptic Totapuri, Alphonso, and Kesar mango puree exported globally to juice, dairy, and confectionery brands."
+    },
+    {
+      "key": "alcoholic beverages",
+      "aliases": [
+        "alcoholic beverage"
+      ],
+      "hs4": "2208",
+      "hs6Examples": [
+        "220830",
+        "220840",
+        "220421"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Goa",
+        "Karnataka",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "North Goa (GA)",
+        "Alwar (RJ)"
+      ],
+      "giTags": [
+        "Goa Feni",
+        "Nashik Valley Wine"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "State excise export permits, destination ABV/methanol lab certificates, and customs strip-stamp compliance.",
+      "rodtepNote": "Verify HS 2208 / 2204 inclusion in current DGFT RoDTEP appendix.",
+      "summary": "Indian single malts, premium whiskies, rum, and Nashik wines gaining share across UAE, Africa, Europe, and Singapore."
+    },
+    {
+      "key": "dairy products",
+      "aliases": [
+        "dairy",
+        "milk products"
+      ],
+      "hs4": "0402",
+      "hs6Examples": [
+        "040210",
+        "040590",
+        "040690"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Punjab",
+        "Tamil Nadu",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Anand (GJ)",
+        "Mehsana (GJ)",
+        "Ludhiana (PB)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Export Inspection Council (EIC) approved dairy establishment, veterinary health certificate, and antibiotic-residue testing.",
+      "rodtepNote": "Eligible under Chapter 04 dairy tariff lines.",
+      "summary": "Skimmed milk powder, clarified butter (ghee), butter, and dairy proteins serving MENA, South Asian, and diaspora markets."
+    },
+    {
+      "key": "egg and live birds poultry",
+      "aliases": [
+        "poultry products",
+        "egg and live birds",
+        "poultry"
+      ],
+      "hs4": "0407",
+      "hs6Examples": [
+        "040721",
+        "040811",
+        "020714"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Telangana",
+        "Maharashtra",
+        "Haryana"
+      ],
+      "odopDistricts": [
+        "Namakkal (TN)",
+        "East Godavari (AP)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Avian-influenza free compartmentalization certificates, EIC/APEDA plant approval, and Salmonella-free testing.",
+      "rodtepNote": "Eligible under HS 0407 / 0408 (table eggs and egg powder).",
+      "summary": "Table eggs, value-added egg powder, and poultry products spearheaded by Tamil Nadu's Namakkal export cluster."
+    },
+    {
+      "key": "pulses",
+      "aliases": [
+        "lentils",
+        "chickpeas"
+      ],
+      "hs4": "0713",
+      "hs6Examples": [
+        "071320",
+        "071340",
+        "071390"
+      ],
+      "topStates": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Sehore (MP)",
+        "Nagaur (RJ)",
+        "Latur (MH)",
+        "Kalaburagi (KA)"
+      ],
+      "giTags": [
+        "Kalaburagi Tur Dal",
+        "Navalgund/Sirohi Regional Pulses"
+      ],
+      "peakSeason": "Mar–Jun",
+      "spsNote": "Phytosanitary certificate and methyl-bromide/phosphine fumigation against storage pests.",
+      "rodtepNote": "Eligible under HS 0713 subject to DGFT export policy.",
+      "summary": "Kabuli chana, split lentils, and specialty Indian dals exported to South Asian, Gulf, and global ethnic retail markets."
+    },
+    {
+      "key": "cucumber and gherkins prepd presvd",
+      "aliases": [
+        "cucumber and gherkins",
+        "cucumber gherkins",
+        "gherkins"
+      ],
+      "hs4": "2001",
+      "hs6Examples": [
+        "20011000",
+        "07114000"
+      ],
+      "topStates": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Tumakuru (KA)",
+        "Hassan (KA)",
+        "Krishnagiri (TN)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "BRC/IFS food safety certification, acetic-acid/brine specs, and EU/US MRL compliance.",
+      "rodtepNote": "Eligible under HS 20011000 / 07114000.",
+      "summary": "Pickled and preserved gherkins grown under contract farming in South India, making India one of the world's top global suppliers."
+    },
+    {
+      "key": "jaggery confectionary",
+      "aliases": [
+        "jaggery and confectionery",
+        "jaggery confectionery"
+      ],
+      "hs4": "1701",
+      "hs6Examples": [
+        "17011310",
+        "170490"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Muzaffarnagar (UP)",
+        "Kolhapur (MH)",
+        "Mandya (KA)"
+      ],
+      "giTags": [
+        "Kolhapur Jaggery",
+        "Marayoor Jaggery"
+      ],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "FSSAI compliance, sulfur-dioxide and heavy-metal tolerances, moisture-barrier export packaging.",
+      "rodtepNote": "Eligible under HS 1704 confectionery and specified 1701 cane jaggery lines.",
+      "summary": "Unrefined sugarcane jaggery and sugar confectionery exported across Middle Eastern, African, and global specialty food markets."
+    },
+    {
+      "key": "cocoa products",
+      "aliases": [
+        "cocoa"
+      ],
+      "hs4": "1806",
+      "hs6Examples": [
+        "180400",
+        "180500",
+        "180690"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Eluru (AP)",
+        "Idukki (KL)",
+        "Dakshina Kannada (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "EU cadmium/heavy-metal residue limits, HACCP compliance, and allergen traceability.",
+      "rodtepNote": "Eligible under Chapter 18 (cocoa butter, powder, and chocolate preparations).",
+      "summary": "Cocoa butter, powder, and compound chocolate preparations manufactured in India for European, US, and ASEAN food processors."
+    },
+    {
+      "key": "maize",
+      "aliases": [
+        "corn"
+      ],
+      "hs4": "1005",
+      "hs6Examples": [
+        "10059000"
+      ],
+      "topStates": [
+        "Karnataka",
+        "Madhya Pradesh",
+        "Bihar",
+        "Telangana",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Davanagere (KA)",
+        "Chhindwara (MP)",
+        "Begusarai (BR)"
+      ],
+      "giTags": [],
+      "peakSeason": "Oct–Feb & Apr–Jun",
+      "spsNote": "Non-GMO certification (key Indian competitive edge), aflatoxin limits (<20 ppb), and moisture <14%.",
+      "rodtepNote": "Eligible under HS 10059000.",
+      "summary": "Non-GMO yellow maize favored by Southeast Asian and South Asian poultry feed mills and industrial starch producers."
+    },
+    {
+      "key": "wheat",
+      "aliases": [
+        "durum wheat"
+      ],
+      "hs4": "1001",
+      "hs6Examples": [
+        "10019910"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Punjab",
+        "Haryana",
+        "Rajasthan"
+      ],
+      "odopDistricts": [
+        "Sehore (MP)",
+        "Kota (RJ)",
+        "Ludhiana (PB)"
+      ],
+      "giTags": [
+        "Sharbati Wheat (MP)",
+        "Bhalia Wheat (GJ)"
+      ],
+      "peakSeason": "Apr–Jul",
+      "spsNote": "Phytosanitary certificate and Karnal-bunt declaration; check DGFT export policy authorization.",
+      "rodtepNote": "Subject to active DGFT wheat export policy restrictions.",
+      "summary": "Milling and durum wheat exports primarily executed through government-authorized food-security shipments to partner nations."
+    },
+    {
+      "key": "natural honey",
+      "aliases": [
+        "honey"
+      ],
+      "hs4": "0409",
+      "hs6Examples": [
+        "04090000"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "West Bengal",
+        "Punjab",
+        "Bihar",
+        "Rajasthan"
+      ],
+      "odopDistricts": [
+        "Saharanpur (UP)",
+        "Bharatpur (RJ)",
+        "South 24 Parganas (WB)"
+      ],
+      "giTags": [
+        "Sundarban Honey",
+        "Kashmir Sulai Honey"
+      ],
+      "peakSeason": "Dec–May",
+      "spsNote": "Mandatory NMR authenticity testing, C3/C4 sugar-syrup screening, and antibiotic-residue clearance via EIC.",
+      "rodtepNote": "Eligible under HS 04090000.",
+      "summary": "Multifloral, mustard, litchi, and forest honey exported predominantly to the United States, UAE, and Saudi Arabia."
+    },
+    {
+      "key": "sheep goat meat",
+      "aliases": [
+        "sheep and goat meat",
+        "mutton"
+      ],
+      "hs4": "0204",
+      "hs6Examples": [
+        "02045000",
+        "02042200"
+      ],
+      "topStates": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Ranga Reddy (TS)",
+        "Anantapur (AP)",
+        "Jaipur (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered plant, chilled 0–4°C cold-chain validation, veterinary & Halal certificates.",
+      "rodtepNote": "Eligible under HS 0204.",
+      "summary": "High-realization fresh chilled and frozen mutton/chevon air-freighted primarily to UAE, Saudi Arabia, Qatar, and Kuwait."
+    },
+    {
+      "key": "floriculture",
+      "aliases": [
+        "cut flowers",
+        "flowers"
+      ],
+      "hs4": "0603",
+      "hs6Examples": [
+        "06031100",
+        "06049000"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Karnataka",
+        "West Bengal",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Krishnagiri/Hosur (TN)",
+        "Bengaluru Rural (KA)",
+        "Pune (MH)"
+      ],
+      "giTags": [
+        "Madurai Malli"
+      ],
+      "peakSeason": "Nov–Feb",
+      "spsNote": "Strict pest-free phytosanitary inspection and uninterrupted airport cold-chain handling.",
+      "rodtepNote": "Eligible under Chapter 06 (live plants, cut roses, and dried botanicals).",
+      "summary": "Fresh cut roses, dried botanicals, and foliage exported from India's Hosur–Bengaluru–Pune floriculture hubs to the US and Europe."
+    },
+    {
+      "key": "fruits vegetables seeds",
+      "aliases": [
+        "fruits and vegetables seeds",
+        "vegetable seeds"
+      ],
+      "hs4": "1209",
+      "hs6Examples": [
+        "120991",
+        "120999"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Karnataka",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Jalna (MH)",
+        "Haveri (KA)",
+        "Karimnagar (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "ISTA germination/purity certification, phytosanitary clearance, and non-GMO declarations.",
+      "rodtepNote": "Eligible under HS 1209.",
+      "summary": "High-value hybrid vegetable and fruit seeds cultivated in India's Jalna–Bengaluru seed corridor for global horticulture."
+    },
+    {
+      "key": "processed fruits juices nuts",
+      "aliases": [
+        "processed fruits and juices",
+        "processed fruits juices",
+        "other processed fruits and vegetables"
+      ],
+      "hs4": "2008",
+      "hs6Examples": [
+        "200899",
+        "200989"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Jalgaon (MH)",
+        "Chittoor (AP)",
+        "Valsad (GJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, pasteurization/aseptic standards, and pesticide MRL testing.",
+      "rodtepNote": "Eligible under Chapter 20 fruit preparations and juices.",
+      "summary": "Guava/banana purees, tropical fruit concentrates, and preserved fruit preparations exported to beverage and retail buyers."
+    },
+    {
+      "key": "milled products",
+      "aliases": [
+        "wheat flour",
+        "flour"
+      ],
+      "hs4": "1101",
+      "hs6Examples": [
+        "11010000",
+        "110290"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Indore (MP)",
+        "Ahmedabad (GJ)",
+        "Kanpur (UP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI milling hygiene, moisture & ash content compliance; monitor DGFT flour export rules.",
+      "rodtepNote": "Check active DGFT Chapter 11 notifications.",
+      "summary": "Specialty flours, semolina, starches, and milled grain derivatives serving food processors and overseas Indian groceries."
+    },
+    {
+      "key": "other fresh fruits",
+      "aliases": [
+        "fresh fruits",
+        "bananas",
+        "pomegranates"
+      ],
+      "hs4": "0803",
+      "hs6Examples": [
+        "08039010",
+        "08109010"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Jalgaon (MH — Banana)",
+        "Solapur (MH — Pomegranate)",
+        "Anantapur (AP)"
+      ],
+      "giTags": [
+        "Jalgaon Banana",
+        "Solapur Pomegranate",
+        "Nagpur Orange"
+      ],
+      "peakSeason": "Oct–May",
+      "spsNote": "APEDA AnarNet traceability (pomegranates), packhouse certification, and cold-chain phytosanitary inspection.",
+      "rodtepNote": "Eligible under Chapter 08 fresh fruit tariff lines.",
+      "summary": "Fast-growing exports of Cavendish bananas, Bhagwa pomegranates, oranges, and tropical fruits to MENA and Europe."
+    },
+    {
+      "key": "other fresh vegetables",
+      "aliases": [
+        "fresh vegetables"
+      ],
+      "hs4": "0709",
+      "hs6Examples": [
+        "070999",
+        "070190"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Gujarat",
+        "Karnataka",
+        "West Bengal"
+      ],
+      "odopDistricts": [
+        "Varanasi (UP)",
+        "Nashik (MH)",
+        "Kolar (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "APEDA VegNet/packhouse compliance, strict EU/UK MRL limits on okra, chillies, and gourds.",
+      "rodtepNote": "Eligible under Chapter 07 fresh vegetable lines.",
+      "summary": "Export-grade okra, green chillies, gourds, potatoes, and ethnic vegetables air-freighted and sea-shipped to UK, UAE, and Nepal."
+    },
+    {
+      "key": "walnuts",
+      "aliases": [
+        "walnut"
+      ],
+      "hs4": "0802",
+      "hs6Examples": [
+        "08023200"
+      ],
+      "topStates": [
+        "Jammu & Kashmir",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "odopDistricts": [
+        "Kupwara (J&K)",
+        "Anantnag (J&K)",
+        "Shopian (J&K)"
+      ],
+      "giTags": [
+        "Kashmir Walnut"
+      ],
+      "peakSeason": "Oct–Feb",
+      "spsNote": "Aflatoxin testing, moisture control (<5%), and vacuum-packed kernel grading.",
+      "rodtepNote": "Eligible under HS 08023200.",
+      "summary": "Organic-by-default Himalayan walnut kernels harvested in Jammu & Kashmir and exported to Europe and the Middle East."
+    },
+    {
+      "key": "other cereals",
+      "aliases": [
+        "millets",
+        "coarse cereals"
+      ],
+      "hs4": "1008",
+      "hs6Examples": [
+        "100829",
+        "100790"
+      ],
+      "topStates": [
+        "Rajasthan",
+        "Karnataka",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Barmer (RJ)",
+        "Alwar (RJ)",
+        "Mandya (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Phytosanitary certificate, purity/foreign-matter screening, and aflatoxin clearance.",
+      "rodtepNote": "Eligible under HS 1007 / 1008 (sorghum, pearl millet, finger millet).",
+      "summary": "Nutri-cereals including bajra (pearl millet), jowar, and ragi experiencing rising global health-food demand."
+    },
+    {
+      "key": "cashew kernel",
+      "aliases": [
+        "cashew kernels"
+      ],
+      "hs4": "0801",
+      "hs6Examples": [
+        "08013210",
+        "08013220"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Kerala",
+        "Andhra Pradesh",
+        "Odisha",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Sindhudurg (MH)",
+        "Kollam (KL)",
+        "Srikakulam (AP)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)",
+        "Vengurla Cashew"
+      ],
+      "peakSeason": "Mar–Jun",
+      "spsNote": "Aflatoxin and moisture (<5%) limits, CEPCI quality grading, and nitrogen-flushed vacuum export packs required.",
+      "rodtepNote": "Eligible under HS 080132 (shelled cashew kernels).",
+      "summary": "Processed whole and split Indian cashew kernels valued in global snacking, bakery, and retail markets."
+    },
+    {
+      "key": "cashew nuts fresh dried in shell",
+      "aliases": [
+        "raw cashew nuts",
+        "cashew in shell"
+      ],
+      "hs4": "0801",
+      "hs6Examples": [
+        "08013100"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Odisha",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Goa"
+      ],
+      "odopDistricts": [
+        "Sindhudurg (MH)",
+        "Koraput (OD)",
+        "North Goa (GA)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)"
+      ],
+      "peakSeason": "Mar–May",
+      "spsNote": "Phytosanitary certificate, moisture limits, and quarantine fumigation against storage pests.",
+      "rodtepNote": "Verify HS 08013100 eligibility on Indian Trade Portal.",
+      "summary": "Raw in-shell cashew nuts harvested across India's Konkan, Malabar, and coastal Andhra–Odisha belts."
+    },
+    {
+      "key": "cashew nuts roasted value added",
+      "aliases": [
+        "roasted cashew",
+        "value added cashew"
+      ],
+      "hs4": "2008",
+      "hs6Examples": [
+        "20081910"
+      ],
+      "topStates": [
+        "Kerala",
+        "Maharashtra",
+        "Karnataka",
+        "Goa"
+      ],
+      "odopDistricts": [
+        "Kollam (KL)",
+        "Dakshina Kannada (KA)",
+        "Sindhudurg (MH)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, HACCP/BRC compliance, peroxide stability, and tree-nut allergen labeling.",
+      "rodtepNote": "Eligible under HS 20081910 (roasted/salted value-added cashew nuts).",
+      "summary": "Higher-realization roasted, salted, and flavored cashew kernels processed in Kollam, Mangaluru, and Goa hubs."
+    },
+    {
+      "key": "cashew shell liquid cnsl",
+      "aliases": [
+        "cashew shell liquid",
+        "cnsl"
+      ],
+      "hs4": "1302",
+      "hs6Examples": [
+        "13021919",
+        "13021990"
+      ],
+      "topStates": [
+        "Kerala",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Kollam (KL)",
+        "Cuddalore (TN)",
+        "Dakshina Kannada (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Industrial cardanol/CNSL shipment: requires MSDS, viscosity/moisture COA, and hazardous-cargo drum labeling.",
+      "rodtepNote": "Eligible under HS 130219 (cashew nutshell liquid).",
+      "summary": "Natural phenolic resin extracted from cashew shells for brake linings, friction dusts, marine coatings, and industrial polymers."
+    },
+    {
+      "key": "animal casings",
+      "aliases": [
+        "sheep casings",
+        "animal casing"
+      ],
+      "hs4": "0504",
+      "hs6Examples": [
+        "05040010",
+        "05040020"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Telangana",
+        "West Bengal",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Meerut (UP)",
+        "Hyderabad (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA/EIC-approved casing establishment, veterinary health certificate, and strict EU/destination sanitary clearance.",
+      "rodtepNote": "Eligible under HS 050400 (salted/preserved natural casings).",
+      "summary": "Natural salted sheep, goat, and cattle casings processed under veterinary supervision for European and Middle Eastern food processors."
+    },
+    {
+      "key": "other oil cake solid resdus",
+      "aliases": [
+        "other oil cake",
+        "oil cake solid residues",
+        "oilcake"
+      ],
+      "hs4": "2306",
+      "hs6Examples": [
+        "230690",
+        "230400",
+        "230500"
+      ],
+      "topStates": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Indore (MP)",
+        "Rajkot (GJ)",
+        "Kota (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Non-GMO certification, aflatoxin/mycotoxin limits, Salmonella-free animal-feed lab certificates, and moisture <12%.",
+      "rodtepNote": "Eligible under Chapter 23 oilcake and deoiled meal subheadings.",
+      "summary": "Protein-rich deoiled meals and solid oilseed residues supplying poultry, cattle, and aquaculture feed mills across Asia."
+    },
+    {
+      "key": "albumin eggs milk",
+      "aliases": [
+        "albumin eggs and milk",
+        "egg albumin",
+        "albumin"
+      ],
+      "hs4": "3502",
+      "hs6Examples": [
+        "35021100",
+        "35022000"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Telangana",
+        "Maharashtra",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Namakkal (TN)",
+        "Hyderabad (TS)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "EIC-approved egg/dairy processing plant, Salmonella and Enterobacteriaceae testing, and veterinary health certificate.",
+      "rodtepNote": "Eligible under HS 350211 (dried egg albumin) and 350220 (milk albumin).",
+      "summary": "Spray-dried egg white and milk albumin protein powders serving global bakery, confectionery, and sports-nutrition buyers."
+    },
+    {
+      "key": "casein",
+      "aliases": [
+        "caseinates"
+      ],
+      "hs4": "3501",
+      "hs6Examples": [
+        "35011000",
+        "35019000"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Punjab",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Anand (GJ)",
+        "Mehsana (GJ)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "EIC-registered dairy plant, heavy-metal and antibiotic-residue testing, and food/industrial-grade COA.",
+      "rodtepNote": "Eligible under HS 35011000 (casein and caseinates).",
+      "summary": "High-purity milk protein casein manufactured in India's Gujarat–Maharashtra–Punjab dairy belt for US and European buyers."
+    },
+    {
+      "key": "others betel leaves nuts",
+      "aliases": [
+        "betel leaves",
+        "betel leaves and nuts",
+        "areca nut"
+      ],
+      "hs4": "1404",
+      "hs6Examples": [
+        "14049040",
+        "08028010"
+      ],
+      "topStates": [
+        "West Bengal",
+        "Karnataka",
+        "Assam",
+        "Uttar Pradesh",
+        "Kerala"
+      ],
+      "odopDistricts": [
+        "Purba Medinipur (WB)",
+        "Varanasi (UP)",
+        "Shimoga (KA)"
+      ],
+      "giTags": [
+        "Banarasi Paan",
+        "Magahi Paan",
+        "Tirur Betel Leaf",
+        "Sirsi Supari"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "Strict EU/UK Salmonella and pesticide MRL lab clearance mandatory for fresh betel leaves alongside phytosanitary inspection.",
+      "rodtepNote": "Check HS 14049040 (betel leaves) and 080280 (areca nuts) on Indian Trade Portal.",
+      "summary": "Specialty horticultural exports led by GI-tagged Indian betel leaves and graded areca nuts shipped to UK, Gulf, and South Asian markets."
+    },
+    {
+      "key": "processed meat",
+      "aliases": [
+        "prepared meat"
+      ],
+      "hs4": "1602",
+      "hs6Examples": [
+        "16025000",
+        "16023200"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Telangana",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Thane (MH)",
+        "Aligarh (UP)",
+        "Hyderabad (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered processing plant, HACCP/ISO 22000, veterinary and Halal certification, and validated cold chain.",
+      "rodtepNote": "Eligible under Chapter 16 prepared and preserved meat lines.",
+      "summary": "Value-added cooked, marinated, and ready-to-cook meat preparations exported from APEDA-approved facilities."
+    },
+    {
+      "key": "other meat",
+      "aliases": [
+        "edible offal"
+      ],
+      "hs4": "0208",
+      "hs6Examples": [
+        "02089090",
+        "02062900"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Telangana",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Aurangabad (MH)",
+        "Ranga Reddy (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered abattoir, veterinary health certificate, and destination sanitary import permit.",
+      "rodtepNote": "Check applicable Chapter 02 tariff lines on Indian Trade Portal.",
+      "summary": "Specialty meat cuts and edible offals exported under APEDA veterinary compliance to MENA and Southeast Asian destinations."
+    },
+    {
+      "key": "chilli",
+      "aliases": [
+        "chillies",
+        "red chilli",
+        "dried chilli"
+      ],
+      "hs4": "0904",
+      "hs6Examples": [
+        "09042110",
+        "09042211"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Madhya Pradesh",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Guntur (AP)",
+        "Khammam (TS)",
+        "Haveri (KA)"
+      ],
+      "giTags": [
+        "Guntur Sannam Chilli",
+        "Byadagi Chilli",
+        "Bhiwapur Chilli"
+      ],
+      "peakSeason": "Feb–Jun",
+      "spsNote": "Spices Board mandatory testing for aflatoxin, Sudan dye, ethylene oxide (EtO), and pesticide MRLs.",
+      "rodtepNote": "Eligible under HS 090421 / 090422.",
+      "summary": "India's highest-earning spice export, anchored by Guntur and Byadagi varieties for China, Thailand, Sri Lanka, and the US."
+    },
+    {
+      "key": "cumin",
+      "aliases": [
+        "cumin seed",
+        "jeera"
+      ],
+      "hs4": "0909",
+      "hs6Examples": [
+        "09093129",
+        "09093200"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "odopDistricts": [
+        "Mehsana/Unjha (GJ)",
+        "Jodhpur (RJ)",
+        "Barmer (RJ)"
+      ],
+      "giTags": [
+        "Unjha Cumin Cluster"
+      ],
+      "peakSeason": "Mar–Jul",
+      "spsNote": "Spices Board purity grading, volatile-oil specs, pyrrolizidine alkaloid (PA) and EU/US MRL compliance.",
+      "rodtepNote": "Eligible under HS 090931 / 090932.",
+      "summary": "Global cumin benchmark traded via Gujarat's Unjha mandi and Western Rajasthan's arid jeera belt."
+    },
+    {
+      "key": "turmeric",
+      "aliases": [
+        "haldi"
+      ],
+      "hs4": "0910",
+      "hs6Examples": [
+        "09103010",
+        "09103030"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Telangana",
+        "Tamil Nadu",
+        "Meghalaya",
+        "Odisha"
+      ],
+      "odopDistricts": [
+        "Sangli (MH)",
+        "Nizamabad (TS)",
+        "Erode (TN)",
+        "Kandhamal (OD)"
+      ],
+      "giTags": [
+        "Erode Manjal",
+        "Sangli Turmeric",
+        "Kandhamal Haldi",
+        "Lakadong Turmeric"
+      ],
+      "peakSeason": "Feb–Jun",
+      "spsNote": "Curcumin % assay, lead-chromate-free verification, heavy metals, and Spices Board export clearance.",
+      "rodtepNote": "Eligible under HS 091030.",
+      "summary": "Whole fingers, bulbs, and high-curcumin turmeric powder led by GI-tagged Erode, Sangli, and Meghalaya Lakadong varieties."
+    },
+    {
+      "key": "tea",
+      "aliases": [
+        "black tea",
+        "green tea",
+        "indian tea"
+      ],
+      "hs4": "0902",
+      "hs6Examples": [
+        "09024020",
+        "09023020",
+        "09021020"
+      ],
+      "topStates": [
+        "Assam",
+        "West Bengal",
+        "Tamil Nadu",
+        "Kerala",
+        "Himachal Pradesh"
+      ],
+      "odopDistricts": [
+        "Dibrugarh (AS)",
+        "Darjeeling (WB)",
+        "Nilgiris (TN)",
+        "Kangra (HP)"
+      ],
+      "giTags": [
+        "Darjeeling Tea",
+        "Assam Orthodox Tea",
+        "Nilgiri Orthodox",
+        "Kangra Tea"
+      ],
+      "peakSeason": "Apr–Nov",
+      "spsNote": "Tea Board exporter registration, EU/Russia MRL residue limits, and GI origin certification for Darjeeling/Assam Orthodox.",
+      "rodtepNote": "Eligible under HS 0902 (orthodox, CTC, and value-added packet teas).",
+      "summary": "Orthodox, CTC, and specialty GI Indian teas exported across UAE, Russia, Iran, UK, and the United States."
+    },
+    {
+      "key": "frozen shrimp",
+      "aliases": [
+        "shrimp",
+        "vannamei shrimp",
+        "prawns"
+      ],
+      "hs4": "0306",
+      "hs6Examples": [
+        "03061720",
+        "03061790"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Gujarat",
+        "West Bengal",
+        "Odisha",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "West Godavari (AP)",
+        "Visakhapatnam (AP)",
+        "Gir Somnath/Veraval (GJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "MPEDA + EIC pre-shipment antibiotic-residue testing (nitrofurans, chloramphenicol), BAP/ASC aquaculture traceability, and US/EU approval.",
+      "rodtepNote": "Eligible under HS 030617 (frozen Vannamei and Black Tiger shrimp).",
+      "summary": "India's largest marine export by value, driven by Andhra Pradesh's Vannamei aquaculture corridor serving the US, China, EU, and Japan."
+    }
+  ],
+  "categoryDefaults": {
+    "cereals": {
+      "hs4": "1006",
+      "hs6Examples": [
+        "100630",
+        "100829"
+      ],
+      "topStates": [
+        "Punjab",
+        "Haryana",
+        "Uttar Pradesh",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Karnal (HR)",
+        "Kakinada (AP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Oct–Apr",
+      "spsNote": "Phytosanitary certificate, moisture limits, and pesticide MRL compliance.",
+      "rodtepNote": "Check Chapter 10 eligibility on Indian Trade Portal / DGFT.",
+      "summary": "APEDA-monitored Indian cereal commodity exported to global grain and food-security markets."
+    },
+    "animal-products": {
+      "hs4": "0202",
+      "hs6Examples": [
+        "020230",
+        "040210"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Anand (GJ)",
+        "Namakkal (TN)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA/EIC registered facility, veterinary health certificate, and destination sanitary compliance.",
+      "rodtepNote": "Check Chapters 02 / 04 / 05 rates on Indian Trade Portal.",
+      "summary": "APEDA-registered animal-origin food commodity processed under veterinary and cold-chain export protocols."
+    },
+    "processed-foods": {
+      "hs4": "2106",
+      "hs6Examples": [
+        "200799",
+        "210690"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Gujarat",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Pune (MH)",
+        "Ahmedabad (GJ)",
+        "Chittoor (AP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, HACCP/ISO 22000 certification, and destination labeling norms.",
+      "rodtepNote": "Generally eligible under Chapters 17–22; confirm exact 8-digit HS line on Indian Trade Portal.",
+      "summary": "Value-added Indian processed food export capturing higher per-tonne realization than raw agricultural commodities."
+    },
+    "pulses-and-oilseeds": {
+      "hs4": "1202",
+      "hs6Examples": [
+        "120242",
+        "071320"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Rajkot (GJ)",
+        "Bikaner (RJ)",
+        "Sehore (MP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–May",
+      "spsNote": "Phytosanitary certificate, aflatoxin screening, and fumigation clearance.",
+      "rodtepNote": "Check Chapters 07 / 12 eligibility on Indian Trade Portal.",
+      "summary": "Indian oilseed, nut, or pulse export serving global edible-oil, snacking, and protein markets."
+    },
+    "fruits": {
+      "hs4": "0804",
+      "hs6Examples": [
+        "080450",
+        "080610"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Ratnagiri (MH)",
+        "Chittoor (AP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Jan–Jul",
+      "spsNote": "APEDA HortiNet traceability, approved packhouse, and pest-free phytosanitary clearance.",
+      "rodtepNote": "Eligible across Chapter 08 fresh fruit lines.",
+      "summary": "Fresh Indian horticultural export supported by APEDA packhouses and cold-chain traceability."
+    },
+    "vegetables": {
+      "hs4": "0703",
+      "hs6Examples": [
+        "070310",
+        "070999"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Varanasi (UP)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–May",
+      "spsNote": "Phytosanitary certificate, packhouse grading, and destination pesticide MRL compliance.",
+      "rodtepNote": "Check Chapter 07 rates and DGFT notices on Indian Trade Portal.",
+      "summary": "Fresh Indian vegetable commodity exported to South Asia, MENA, and European markets."
+    },
+    "floriculture": {
+      "hs4": "0603",
+      "hs6Examples": [
+        "060311",
+        "120991"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Krishnagiri (TN)",
+        "Jalna (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Mar",
+      "spsNote": "Phytosanitary inspection and cold-chain/ISTA certification.",
+      "rodtepNote": "Eligible under Chapters 06 / 12.",
+      "summary": "Indian floriculture or horticultural seed export produced in specialized polyhouse and seed corridors."
+    },
+    "other": {
+      "hs4": "1404",
+      "hs6Examples": [
+        "14049040"
+      ],
+      "topStates": [
+        "West Bengal",
+        "Assam",
+        "Karnataka",
+        "Odisha"
+      ],
+      "odopDistricts": [
+        "Purba Medinipur (WB)",
+        "Dakshina Kannada (KA)"
+      ],
+      "giTags": [
+        "Magahi Paan",
+        "Banarasi Paan",
+        "Tirur Betel Leaf"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "Phytosanitary certificate and strict EU/UK Salmonella & pesticide MRL screening on betel leaves.",
+      "rodtepNote": "Check Chapter 14 / 08 HS lines on Indian Trade Portal.",
+      "summary": "Specialty APEDA-scheduled agricultural products including GI-tagged Indian betel leaves and areca nuts."
+    }
+  }
+}

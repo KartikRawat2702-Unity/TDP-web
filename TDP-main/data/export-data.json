@@ -1,0 +1,2280 @@
+{
+  "stats": {
+    "totalExport": 27891210000.0,
+    "topProduct": "Non Basmati Rice",
+    "topDestination": "United Arab Emirates",
+    "fastestGrowing": "Egg and Live Birds (Poultry)",
+    "fastestGrowingYoY": 120.89,
+    "financialYear": "2025-26"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Non Basmati Rice",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 5864460000.0,
+      "quantity": 15044500.66,
+      "yoyGrowthPct": -10.16,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 4570060000.0,
+          "quantityMt": 11116533.98
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 6527690000.0,
+          "quantityMt": 14128966.33
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 5864460000.0,
+          "quantityMt": 15044500.66
+        }
+      ],
+      "hs4": "1006",
+      "hs6Examples": [
+        "100630",
+        "100640"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Chhattisgarh",
+        "West Bengal",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Kakinada (AP)",
+        "Dhamtari (CG)",
+        "Purba Bardhaman (WB)"
+      ],
+      "giTags": [
+        "Gobindobhog Rice",
+        "Kala Namak Rice",
+        "Navara Rice"
+      ],
+      "peakSeason": "Oct–Mar",
+      "spsNote": "Phytosanitary certificate required; monitor moisture, broken-grain %, and importing-country pesticide MRLs.",
+      "rodtepNote": "Eligible under ITC(HS) 1006 subject to active DGFT export policy notifications.",
+      "enrichmentLevel": "commodity",
+      "desc": "India's largest agricultural export by physical tonnage, anchoring staple grain supply across West Africa, South Asia, and the Middle East.",
+      "valueInrCr": 51892.3,
+      "topDestinations": [
+        {
+          "country": "Benin",
+          "value": 672310000.0,
+          "sharePct": 11.46
+        },
+        {
+          "country": "Bangladesh",
+          "value": 544920000.0,
+          "sharePct": 9.29
+        },
+        {
+          "country": "Guinea",
+          "value": 387720000.0,
+          "sharePct": 6.61
+        },
+        {
+          "country": "Togo",
+          "value": 385900000.0,
+          "sharePct": 6.58
+        },
+        {
+          "country": "Cote d'Ivoire",
+          "value": 316260000.0,
+          "sharePct": 5.39
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Basmati Rice",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 5672890000.0,
+      "quantity": 6521009.22,
+      "yoyGrowthPct": -4.57,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 5837120000.0,
+          "quantityMt": 5242048.39
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 5944490000.0,
+          "quantityMt": 6065483.42
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 5672890000.0,
+          "quantityMt": 6521009.22
+        }
+      ],
+      "hs4": "1006",
+      "hs6Examples": [
+        "10063020"
+      ],
+      "topStates": [
+        "Punjab",
+        "Haryana",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "Himachal Pradesh"
+      ],
+      "odopDistricts": [
+        "Karnal (HR)",
+        "Amritsar (PB)",
+        "Saharanpur (UP)"
+      ],
+      "giTags": [
+        "Basmati (7-State Indo-Gangetic GI)"
+      ],
+      "peakSeason": "Nov–Feb",
+      "spsNote": "Strict EU/UK MRL screening (Tricyclazole, Thiamethoxam) and APEDA Basmati export registration required.",
+      "rodtepNote": "Eligible under HS 10063020; verify current RoDTEP cap and MEP notifications on DGFT.",
+      "enrichmentLevel": "commodity",
+      "desc": "Premium extra-long-grain aromatic rice commanding India's highest cereal export realization across Saudi Arabia, Iran, Iraq, and Western retail markets.",
+      "valueInrCr": 50138.3,
+      "topDestinations": [
+        {
+          "country": "Saudi Arabia",
+          "value": 942990000.0,
+          "sharePct": 16.62
+        },
+        {
+          "country": "Iran",
+          "value": 789930000.0,
+          "sharePct": 13.92
+        },
+        {
+          "country": "Iraq",
+          "value": 634070000.0,
+          "sharePct": 11.18
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 464170000.0,
+          "sharePct": 8.18
+        },
+        {
+          "country": "Yemen",
+          "value": 323200000.0,
+          "sharePct": 5.7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Buffalo Meat",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 5098830000.0,
+      "quantity": 1419659.66,
+      "yoyGrowthPct": 25.56,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 3740840000.0,
+          "quantityMt": 1295612.56
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 4060790000.0,
+          "quantityMt": 1254782.75
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 5098830000.0,
+          "quantityMt": 1419659.66
+        }
+      ],
+      "hs4": "0202",
+      "hs6Examples": [
+        "02023000"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Punjab",
+        "Telangana",
+        "Bihar"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Unnao (UP)",
+        "Aurangabad (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Mandatory APEDA-registered integrated abattoir, veterinary health certificate, Halal certification, and FMD-free protocols.",
+      "rodtepNote": "Eligible under HS 02023000 (boneless frozen bovine meat).",
+      "enrichmentLevel": "commodity",
+      "desc": "Export-grade boneless frozen buffalo meat processed in APEDA-approved plants, led by demand from Vietnam, Malaysia, Egypt, and Iraq.",
+      "valueInrCr": 45198.2,
+      "topDestinations": [
+        {
+          "country": "Vietnam",
+          "value": 933930000.0,
+          "sharePct": 18.32
+        },
+        {
+          "country": "Egypt",
+          "value": 724980000.0,
+          "sharePct": 14.22
+        },
+        {
+          "country": "Malaysia",
+          "value": 654050000.0,
+          "sharePct": 12.83
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 444240000.0,
+          "sharePct": 8.71
+        },
+        {
+          "country": "Saudi Arabia",
+          "value": 359300000.0,
+          "sharePct": 7.05
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Miscellaneous Preparations",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 1493690000.0,
+      "quantity": 903573.71,
+      "yoyGrowthPct": 1.15,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 1326240000.0,
+          "quantityMt": 1046038.39
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 1476710000.0,
+          "quantityMt": 1005318.21
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 1493690000.0,
+          "quantityMt": 903573.71
+        }
+      ],
+      "hs4": "2106",
+      "hs6Examples": [
+        "210690"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Gujarat",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Pune (MH)",
+        "Ahmedabad (GJ)",
+        "Coimbatore (TN)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, nutritional & allergen labeling, and destination food-additive clearance required.",
+      "rodtepNote": "Eligible across most HS 210690 food preparation subheadings.",
+      "enrichmentLevel": "commodity",
+      "desc": "Value-added ready-to-eat culinary mixes, protein concentrates, and ethnic food preparations serving global retail and diaspora shelves.",
+      "valueInrCr": 13196.6,
+      "topDestinations": [
+        {
+          "country": "United States",
+          "value": 265570000.0,
+          "sharePct": 17.78
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 192640000.0,
+          "sharePct": 12.9
+        },
+        {
+          "country": "Malaysia",
+          "value": 100250000.0,
+          "sharePct": 6.71
+        },
+        {
+          "country": "United Kingdom",
+          "value": 96880000.0,
+          "sharePct": 6.49
+        },
+        {
+          "country": "Australia",
+          "value": 84570000.0,
+          "sharePct": 5.66
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Cereal Preparations",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 1006950000.0,
+      "quantity": 657352.43,
+      "yoyGrowthPct": 7.84,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 841790000.0,
+          "quantityMt": 534068.27
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 933780000.0,
+          "quantityMt": 594596.57
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 1006950000.0,
+          "quantityMt": 657352.43
+        }
+      ],
+      "hs4": "1904",
+      "hs6Examples": [
+        "190410",
+        "190531",
+        "190590"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Gujarat",
+        "Punjab",
+        "Uttar Pradesh",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Indore (MP)",
+        "Vadodara (GJ)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI + HACCP/ISO 22000 plant compliance, shelf-life stability, and trans-fat/allergen disclosures.",
+      "rodtepNote": "Eligible under Chapter 19 (biscuits, malt extracts, pasta, and breakfast cereals).",
+      "enrichmentLevel": "commodity",
+      "desc": "Packaged biscuits, malt-based foods, pasta, and extruded cereal snacks generating steady high-margin FMCG export growth.",
+      "valueInrCr": 8893.6,
+      "topDestinations": [
+        {
+          "country": "United States",
+          "value": 136470000.0,
+          "sharePct": 13.55
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 84890000.0,
+          "sharePct": 8.43
+        },
+        {
+          "country": "United Kingdom",
+          "value": 62680000.0,
+          "sharePct": 6.23
+        },
+        {
+          "country": "Nepal",
+          "value": 47920000.0,
+          "sharePct": 4.76
+        },
+        {
+          "country": "Canada",
+          "value": 45560000.0,
+          "sharePct": 4.52
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Pulses",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 969580000.0,
+      "quantity": 1000547.46,
+      "yoyGrowthPct": 13.41,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 686930000.0,
+          "quantityMt": 626653.8
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 854960000.0,
+          "quantityMt": 793291.42
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 969580000.0,
+          "quantityMt": 1000547.46
+        }
+      ],
+      "hs4": "0713",
+      "hs6Examples": [
+        "071320",
+        "071340",
+        "071390"
+      ],
+      "topStates": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Sehore (MP)",
+        "Nagaur (RJ)",
+        "Latur (MH)",
+        "Kalaburagi (KA)"
+      ],
+      "giTags": [
+        "Kalaburagi Tur Dal",
+        "Navalgund/Sirohi Regional Pulses"
+      ],
+      "peakSeason": "Mar–Jun",
+      "spsNote": "Phytosanitary certificate and methyl-bromide/phosphine fumigation against storage pests.",
+      "rodtepNote": "Eligible under HS 0713 subject to DGFT export policy.",
+      "enrichmentLevel": "commodity",
+      "desc": "Kabuli chana, split lentils, and specialty Indian dals exported to South Asian, Gulf, and global ethnic retail markets."
+    },
+    {
+      "id": 7,
+      "name": "Processed Vegetables",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 932250000.0,
+      "quantity": 726874.7,
+      "yoyGrowthPct": 3.92,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 787280000.0,
+          "quantityMt": 537555.87
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 897070000.0,
+          "quantityMt": 614979.11
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 932250000.0,
+          "quantityMt": 726874.7
+        }
+      ],
+      "hs4": "2005",
+      "hs6Examples": [
+        "200599",
+        "071220",
+        "200190"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Bhavnagar (GJ)",
+        "Nashik (MH)",
+        "Tumakuru (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA/FSSAI-approved processing units, microbiological clearance, and EU/US pesticide MRL compliance.",
+      "rodtepNote": "Eligible under Chapters 07 (dehydrated) and 20 (prepared/preserved vegetables).",
+      "enrichmentLevel": "commodity",
+      "desc": "Dehydrated onions, garlic flakes, canned vegetables, and frozen produce supplying global foodservice and seasoning manufacturers."
+    },
+    {
+      "id": 8,
+      "name": "Other Fresh Fruits",
+      "category": "fruits",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 722690000.0,
+      "quantity": 1455983.28,
+      "yoyGrowthPct": 27.56,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 456410000.0,
+          "quantityMt": 887925.95
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 566550000.0,
+          "quantityMt": 1113355.66
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 722690000.0,
+          "quantityMt": 1455983.28
+        }
+      ],
+      "hs4": "0803",
+      "hs6Examples": [
+        "08039010",
+        "08109010"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Jalgaon (MH — Banana)",
+        "Solapur (MH — Pomegranate)",
+        "Anantapur (AP)"
+      ],
+      "giTags": [
+        "Jalgaon Banana",
+        "Solapur Pomegranate",
+        "Nagpur Orange"
+      ],
+      "peakSeason": "Oct–May",
+      "spsNote": "APEDA AnarNet traceability (pomegranates), packhouse certification, and cold-chain phytosanitary inspection.",
+      "rodtepNote": "Eligible under Chapter 08 fresh fruit tariff lines.",
+      "enrichmentLevel": "commodity",
+      "desc": "Fast-growing exports of Cavendish bananas, Bhagwa pomegranates, oranges, and tropical fruits to MENA and Europe."
+    },
+    {
+      "id": 9,
+      "name": "Groundnuts",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 690930000.0,
+      "quantity": 663809.63,
+      "yoyGrowthPct": -13.09,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 860730000.0,
+          "quantityMt": 680698.61
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 794990000.0,
+          "quantityMt": 746303.13
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 690930000.0,
+          "quantityMt": 663809.63
+        }
+      ],
+      "hs4": "1202",
+      "hs6Examples": [
+        "12024210",
+        "12024290"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Rajasthan",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Rajkot (GJ)",
+        "Junagadh (GJ)",
+        "Bikaner (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Mar",
+      "spsNote": "Strict aflatoxin testing via APEDA Peanut.Net accredited laboratories required for EU, ASEAN, and East Asian buyers.",
+      "rodtepNote": "Eligible under HS 120242 (shelled groundnuts).",
+      "enrichmentLevel": "commodity",
+      "desc": "Bold and Java variety shelled groundnuts exported across Indonesia, Vietnam, Philippines, and Malaysia for edible and oil markets."
+    },
+    {
+      "id": 10,
+      "name": "Processed Fruits, Juices & Nuts",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 662830000.0,
+      "quantity": 527115.65,
+      "yoyGrowthPct": -5.05,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 659790000.0,
+          "quantityMt": 486668.24
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 698110000.0,
+          "quantityMt": 500280.55
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 662830000.0,
+          "quantityMt": 527115.65
+        }
+      ],
+      "hs4": "2008",
+      "hs6Examples": [
+        "200899",
+        "200989"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Jalgaon (MH)",
+        "Chittoor (AP)",
+        "Valsad (GJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, pasteurization/aseptic standards, and pesticide MRL testing.",
+      "rodtepNote": "Eligible under Chapter 20 fruit preparations and juices.",
+      "enrichmentLevel": "commodity",
+      "desc": "Guava/banana purees, tropical fruit concentrates, and preserved fruit preparations exported to beverage and retail buyers."
+    },
+    {
+      "id": 11,
+      "name": "Guargum",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 550130000.0,
+      "quantity": 474519.38,
+      "yoyGrowthPct": -3.31,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 541650000.0,
+          "quantityMt": 417674.38
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 568970000.0,
+          "quantityMt": 453612.53
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 550130000.0,
+          "quantityMt": 474519.38
+        }
+      ],
+      "hs4": "1302",
+      "hs6Examples": [
+        "13023230"
+      ],
+      "topStates": [
+        "Rajasthan",
+        "Haryana",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Jodhpur (RJ)",
+        "Bikaner (RJ)",
+        "Barmer (RJ)",
+        "Sri Ganganagar (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Mandatory Pentachlorophenol (PCP) and dioxin-free lab certification for EU and North American food-grade shipments.",
+      "rodtepNote": "Eligible under HS 13023230 (guar gum treated and pulverized).",
+      "enrichmentLevel": "commodity",
+      "desc": "Food-grade thickener and industrial hydrocolloid splits/powder where Rajasthan contributes over 75% of India's national production."
+    },
+    {
+      "id": 12,
+      "name": "Jaggery & Confectionery",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 466040000.0,
+      "quantity": 549934.39,
+      "yoyGrowthPct": 14.53,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 430880000.0,
+          "quantityMt": 516746.16
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 406920000.0,
+          "quantityMt": 471057.3
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 466040000.0,
+          "quantityMt": 549934.39
+        }
+      ],
+      "hs4": "1701",
+      "hs6Examples": [
+        "17011310",
+        "170490"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Muzaffarnagar (UP)",
+        "Kolhapur (MH)",
+        "Mandya (KA)"
+      ],
+      "giTags": [
+        "Kolhapur Jaggery",
+        "Marayoor Jaggery"
+      ],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "FSSAI compliance, sulfur-dioxide and heavy-metal tolerances, moisture-barrier export packaging.",
+      "rodtepNote": "Eligible under HS 1704 confectionery and specified 1701 cane jaggery lines.",
+      "enrichmentLevel": "commodity",
+      "desc": "Unrefined sugarcane jaggery and sugar confectionery exported across Middle Eastern, African, and global specialty food markets."
+    },
+    {
+      "id": 13,
+      "name": "Fresh Onions",
+      "category": "vegetables",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 397260000.0,
+      "quantity": 1547940.07,
+      "yoyGrowthPct": -12.49,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 473720000.0,
+          "quantityMt": 1717439.35
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 453950000.0,
+          "quantityMt": 1147721.88
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 397260000.0,
+          "quantityMt": 1547940.07
+        }
+      ],
+      "hs4": "0703",
+      "hs6Examples": [
+        "07031019"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Indore (MP)",
+        "Bhavnagar (GJ)"
+      ],
+      "giTags": [
+        "Alibag White Onion",
+        "Lasalgaon Onion Belt"
+      ],
+      "peakSeason": "Dec–May",
+      "spsNote": "Phytosanitary certificate and grading compliance; monitor periodic DGFT export duty or MEP notifications.",
+      "rodtepNote": "Check active DGFT notifications (policy status fluctuates with domestic buffer conditions).",
+      "enrichmentLevel": "commodity",
+      "desc": "India's flagship fresh vegetable export, anchored by Nashik's Lasalgaon mandi serving Bangladesh, Malaysia, UAE, and Sri Lanka."
+    },
+    {
+      "id": 14,
+      "name": "Maize",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 374780000.0,
+      "quantity": 1280760.59,
+      "yoyGrowthPct": 86.3,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 443530000.0,
+          "quantityMt": 1442671.48
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 201170000.0,
+          "quantityMt": 556416.88
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 374780000.0,
+          "quantityMt": 1280760.59
+        }
+      ],
+      "hs4": "1005",
+      "hs6Examples": [
+        "10059000"
+      ],
+      "topStates": [
+        "Karnataka",
+        "Madhya Pradesh",
+        "Bihar",
+        "Telangana",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Davanagere (KA)",
+        "Chhindwara (MP)",
+        "Begusarai (BR)"
+      ],
+      "giTags": [],
+      "peakSeason": "Oct–Feb & Apr–Jun",
+      "spsNote": "Non-GMO certification (key Indian competitive edge), aflatoxin limits (<20 ppb), and moisture <14%.",
+      "rodtepNote": "Eligible under HS 10059000.",
+      "enrichmentLevel": "commodity",
+      "desc": "Non-GMO yellow maize favored by Southeast Asian and South Asian poultry feed mills and industrial starch producers."
+    },
+    {
+      "id": 15,
+      "name": "Fresh Grapes",
+      "category": "fruits",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 367980000.0,
+      "quantity": 224401.23,
+      "yoyGrowthPct": 4.08,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 417070000.0,
+          "quantityMt": 343982.34
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 353540000.0,
+          "quantityMt": 271253.87
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 367980000.0,
+          "quantityMt": 224401.23
+        }
+      ],
+      "hs4": "0806",
+      "hs6Examples": [
+        "08061000"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "Sangli (MH)",
+        "Vijayapura (KA)"
+      ],
+      "giTags": [
+        "Nashik Grapes"
+      ],
+      "peakSeason": "Jan–Apr",
+      "spsNote": "Mandatory APEDA GrapeNet farm-to-packhouse traceability and EU/UK MRL laboratory clearance.",
+      "rodtepNote": "Eligible under HS 08061000 (fresh table grapes).",
+      "enrichmentLevel": "commodity",
+      "desc": "Export-grade Thompson Seedless and Sharad table grapes shipped under cold-chain traceability to the Netherlands, UK, Russia, and UAE."
+    },
+    {
+      "id": 16,
+      "name": "Alcoholic Beverages",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 364700000.0,
+      "quantity": 225704.83,
+      "yoyGrowthPct": 3.26,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 375090000.0,
+          "quantityMt": 262778.43
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 353170000.0,
+          "quantityMt": 221821.67
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 364700000.0,
+          "quantityMt": 225704.83
+        }
+      ],
+      "hs4": "2208",
+      "hs6Examples": [
+        "220830",
+        "220840",
+        "220421"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Goa",
+        "Karnataka",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Nashik (MH)",
+        "North Goa (GA)",
+        "Alwar (RJ)"
+      ],
+      "giTags": [
+        "Goa Feni",
+        "Nashik Valley Wine"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "State excise export permits, destination ABV/methanol lab certificates, and customs strip-stamp compliance.",
+      "rodtepNote": "Verify HS 2208 / 2204 inclusion in current DGFT RoDTEP appendix.",
+      "enrichmentLevel": "commodity",
+      "desc": "Indian single malts, premium whiskies, rum, and Nashik wines gaining share across UAE, Africa, Europe, and Singapore."
+    },
+    {
+      "id": 17,
+      "name": "Other Fresh Vegetables",
+      "category": "vegetables",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 363140000.0,
+      "quantity": 890060.23,
+      "yoyGrowthPct": -0.55,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 354770000.0,
+          "quantityMt": 918601.67
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 365150000.0,
+          "quantityMt": 912702.01
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 363140000.0,
+          "quantityMt": 890060.23
+        }
+      ],
+      "hs4": "0709",
+      "hs6Examples": [
+        "070999",
+        "070190"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Gujarat",
+        "Karnataka",
+        "West Bengal"
+      ],
+      "odopDistricts": [
+        "Varanasi (UP)",
+        "Nashik (MH)",
+        "Kolar (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "APEDA VegNet/packhouse compliance, strict EU/UK MRL limits on okra, chillies, and gourds.",
+      "rodtepNote": "Eligible under Chapter 07 fresh vegetable lines.",
+      "enrichmentLevel": "commodity",
+      "desc": "Export-grade okra, green chillies, gourds, potatoes, and ethnic vegetables air-freighted and sea-shipped to UK, UAE, and Nepal."
+    },
+    {
+      "id": 18,
+      "name": "Cucumber And Gherkins(Prepd. & Presvd)",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 307660000.0,
+      "quantity": 314518.67,
+      "yoyGrowthPct": 0.31,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 256580000.0,
+          "quantityMt": 244243.52
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 306720000.0,
+          "quantityMt": 289594.37
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 307660000.0,
+          "quantityMt": 314518.67
+        }
+      ],
+      "hs4": "2001",
+      "hs6Examples": [
+        "20011000",
+        "07114000"
+      ],
+      "topStates": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Tumakuru (KA)",
+        "Hassan (KA)",
+        "Krishnagiri (TN)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "BRC/IFS food safety certification, acetic-acid/brine specs, and EU/US MRL compliance.",
+      "rodtepNote": "Eligible under HS 20011000 / 07114000.",
+      "enrichmentLevel": "commodity",
+      "desc": "Pickled and preserved gherkins grown under contract farming in South India, making India one of the world's top global suppliers."
+    },
+    {
+      "id": 19,
+      "name": "Cashew Kernel",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 265080000.0,
+      "quantity": 32998.91,
+      "yoyGrowthPct": -9.8,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 317470000.0,
+          "quantityMt": 46852.63
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 293870000.0,
+          "quantityMt": 37777.63
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 265080000.0,
+          "quantityMt": 32998.91
+        }
+      ],
+      "hs4": "0801",
+      "hs6Examples": [
+        "08013210",
+        "08013220"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Kerala",
+        "Andhra Pradesh",
+        "Odisha",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Sindhudurg (MH)",
+        "Kollam (KL)",
+        "Srikakulam (AP)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)",
+        "Vengurla Cashew"
+      ],
+      "peakSeason": "Mar–Jun",
+      "spsNote": "Aflatoxin and moisture (<5%) limits, CEPCI quality grading, and nitrogen-flushed vacuum export packs required.",
+      "rodtepNote": "Eligible under HS 080132 (shelled cashew kernels).",
+      "enrichmentLevel": "commodity",
+      "desc": "Processed whole and split Indian cashew kernels valued in global snacking, bakery, and retail markets."
+    },
+    {
+      "id": 20,
+      "name": "Egg and Live Birds (Poultry)",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 214090000.0,
+      "quantity": 2446440.32,
+      "yoyGrowthPct": 120.89,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 113510000.0,
+          "quantityMt": 1258246.73
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 96920000.0,
+          "quantityMt": 1016369.28
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 214090000.0,
+          "quantityMt": 2446440.32
+        }
+      ],
+      "hs4": "0407",
+      "hs6Examples": [
+        "040721",
+        "040811",
+        "020714"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Telangana",
+        "Maharashtra",
+        "Haryana"
+      ],
+      "odopDistricts": [
+        "Namakkal (TN)",
+        "East Godavari (AP)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Avian-influenza free compartmentalization certificates, EIC/APEDA plant approval, and Salmonella-free testing.",
+      "rodtepNote": "Eligible under HS 0407 / 0408 (table eggs and egg powder).",
+      "enrichmentLevel": "commodity",
+      "desc": "Table eggs, value-added egg powder, and poultry products spearheaded by Tamil Nadu's Namakkal export cluster."
+    },
+    {
+      "id": 21,
+      "name": "Natural Honey",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 207970000.0,
+      "quantity": 114570.19,
+      "yoyGrowthPct": 0.73,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 177520000.0,
+          "quantityMt": 107963.21
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 206470000.0,
+          "quantityMt": 100773.14
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 207970000.0,
+          "quantityMt": 114570.19
+        }
+      ],
+      "hs4": "0409",
+      "hs6Examples": [
+        "04090000"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "West Bengal",
+        "Punjab",
+        "Bihar",
+        "Rajasthan"
+      ],
+      "odopDistricts": [
+        "Saharanpur (UP)",
+        "Bharatpur (RJ)",
+        "South 24 Parganas (WB)"
+      ],
+      "giTags": [
+        "Sundarban Honey",
+        "Kashmir Sulai Honey"
+      ],
+      "peakSeason": "Dec–May",
+      "spsNote": "Mandatory NMR authenticity testing, C3/C4 sugar-syrup screening, and antibiotic-residue clearance via EIC.",
+      "rodtepNote": "Eligible under HS 04090000.",
+      "enrichmentLevel": "commodity",
+      "desc": "Multifloral, mustard, litchi, and forest honey exported predominantly to the United States, UAE, and Saudi Arabia."
+    },
+    {
+      "id": 22,
+      "name": "Fruits & Vegetables Seeds",
+      "category": "floriculture",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 165710000.0,
+      "quantity": 18185.59,
+      "yoyGrowthPct": 3.89,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 132830000.0,
+          "quantityMt": 17711.9
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 159510000.0,
+          "quantityMt": 22798.5
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 165710000.0,
+          "quantityMt": 18185.59
+        }
+      ],
+      "hs4": "1209",
+      "hs6Examples": [
+        "120991",
+        "120999"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Karnataka",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Jalna (MH)",
+        "Haveri (KA)",
+        "Karimnagar (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "ISTA germination/purity certification, phytosanitary clearance, and non-GMO declarations.",
+      "rodtepNote": "Eligible under HS 1209.",
+      "enrichmentLevel": "commodity",
+      "desc": "High-value hybrid vegetable and fruit seeds cultivated in India's Jalna–Bengaluru seed corridor for global horticulture."
+    },
+    {
+      "id": 23,
+      "name": "Cashew Nuts Fresh/Dried In Shell",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 114120000.0,
+      "quantity": 77806.41,
+      "yoyGrowthPct": 157.32,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 21400000.0,
+          "quantityMt": 18955.75
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 44350000.0,
+          "quantityMt": 27466.25
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 114120000.0,
+          "quantityMt": 77806.41
+        }
+      ],
+      "hs4": "0801",
+      "hs6Examples": [
+        "08013100"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Odisha",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Goa"
+      ],
+      "odopDistricts": [
+        "Sindhudurg (MH)",
+        "Koraput (OD)",
+        "North Goa (GA)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)"
+      ],
+      "peakSeason": "Mar–May",
+      "spsNote": "Phytosanitary certificate, moisture limits, and quarantine fumigation against storage pests.",
+      "rodtepNote": "Verify HS 08013100 eligibility on Indian Trade Portal.",
+      "enrichmentLevel": "commodity",
+      "desc": "Raw in-shell cashew nuts harvested across India's Konkan, Malabar, and coastal Andhra–Odisha belts."
+    },
+    {
+      "id": 24,
+      "name": "Sheep/Goat Meat",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 103570000.0,
+      "quantity": 13340.15,
+      "yoyGrowthPct": 21.93,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 77680000.0,
+          "quantityMt": 10829.0
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 84940000.0,
+          "quantityMt": 11581.07
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 103570000.0,
+          "quantityMt": 13340.15
+        }
+      ],
+      "hs4": "0204",
+      "hs6Examples": [
+        "02045000",
+        "02042200"
+      ],
+      "topStates": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Ranga Reddy (TS)",
+        "Anantapur (AP)",
+        "Jaipur (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered plant, chilled 0–4°C cold-chain validation, veterinary & Halal certificates.",
+      "rodtepNote": "Eligible under HS 0204.",
+      "enrichmentLevel": "commodity",
+      "desc": "High-realization fresh chilled and frozen mutton/chevon air-freighted primarily to UAE, Saudi Arabia, Qatar, and Kuwait."
+    },
+    {
+      "id": 25,
+      "name": "Floriculture",
+      "category": "floriculture",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 92550000.0,
+      "quantity": 22184.15,
+      "yoyGrowthPct": 4.48,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 86630000.0,
+          "quantityMt": 19677.89
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 88580000.0,
+          "quantityMt": 21039.14
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 92550000.0,
+          "quantityMt": 22184.15
+        }
+      ],
+      "hs4": "0603",
+      "hs6Examples": [
+        "06031100",
+        "06049000"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Karnataka",
+        "West Bengal",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Krishnagiri/Hosur (TN)",
+        "Bengaluru Rural (KA)",
+        "Pune (MH)"
+      ],
+      "giTags": [
+        "Madurai Malli"
+      ],
+      "peakSeason": "Nov–Feb",
+      "spsNote": "Strict pest-free phytosanitary inspection and uninterrupted airport cold-chain handling.",
+      "rodtepNote": "Eligible under Chapter 06 (live plants, cut roses, and dried botanicals).",
+      "enrichmentLevel": "commodity",
+      "desc": "Fresh cut roses, dried botanicals, and foliage exported from India's Hosur–Bengaluru–Pune floriculture hubs to the US and Europe."
+    },
+    {
+      "id": 26,
+      "name": "Mango Pulp",
+      "category": "processed-foods",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 68430000.0,
+      "quantity": 62864.09,
+      "yoyGrowthPct": -14.89,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 75350000.0,
+          "quantityMt": 60900.21
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 80400000.0,
+          "quantityMt": 63253.15
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 68430000.0,
+          "quantityMt": 62864.09
+        }
+      ],
+      "hs4": "2007",
+      "hs6Examples": [
+        "20079910"
+      ],
+      "topStates": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "odopDistricts": [
+        "Chittoor (AP)",
+        "Krishnagiri (TN)",
+        "Ratnagiri (MH)"
+      ],
+      "giTags": [
+        "Ratnagiri Alphonso",
+        "Gir Kesar"
+      ],
+      "peakSeason": "May–Aug (aseptic shipped year-round)",
+      "spsNote": "Aseptic drum/can integrity, Brix and acidity tolerances, HACCP and FSSAI export certification.",
+      "rodtepNote": "Eligible under HS 20079910.",
+      "enrichmentLevel": "commodity",
+      "desc": "Aseptic Totapuri, Alphonso, and Kesar mango puree exported globally to juice, dairy, and confectionery brands."
+    },
+    {
+      "id": 27,
+      "name": "Millet",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 61570000.0,
+      "quantity": 138689.25,
+      "yoyGrowthPct": 4.0,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 58940000.0,
+          "quantityMt": 132985.4
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 59200000.0,
+          "quantityMt": 121365.04
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 61570000.0,
+          "quantityMt": 138689.25
+        }
+      ],
+      "hs4": "1008",
+      "hs6Examples": [
+        "100829",
+        "100790"
+      ],
+      "topStates": [
+        "Rajasthan",
+        "Karnataka",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Barmer (RJ)",
+        "Alwar (RJ)",
+        "Mandya (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Phytosanitary certificate, purity/foreign-matter screening, and aflatoxin clearance.",
+      "rodtepNote": "Eligible under HS 1007 / 1008 (sorghum, pearl millet, finger millet).",
+      "enrichmentLevel": "commodity",
+      "desc": "Nutri-cereals including bajra (pearl millet), jowar, and ragi experiencing rising global health-food demand."
+    },
+    {
+      "id": 28,
+      "name": "Animal Casings",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 58910000.0,
+      "quantity": 16189.48,
+      "yoyGrowthPct": -1.5,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 48120000.0,
+          "quantityMt": 15009.3
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 59810000.0,
+          "quantityMt": 18413.87
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 58910000.0,
+          "quantityMt": 16189.48
+        }
+      ],
+      "hs4": "0504",
+      "hs6Examples": [
+        "05040010",
+        "05040020"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Telangana",
+        "West Bengal",
+        "Tamil Nadu"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Meerut (UP)",
+        "Hyderabad (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA/EIC-approved casing establishment, veterinary health certificate, and strict EU/destination sanitary clearance.",
+      "rodtepNote": "Eligible under HS 050400 (salted/preserved natural casings).",
+      "enrichmentLevel": "commodity",
+      "desc": "Natural salted sheep, goat, and cattle casings processed under veterinary supervision for European and Middle Eastern food processors."
+    },
+    {
+      "id": 29,
+      "name": "Fresh Mangoes",
+      "category": "fruits",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 54000000.0,
+      "quantity": 31819.45,
+      "yoyGrowthPct": -4.48,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 60140000.0,
+          "quantityMt": 32104.09
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 56530000.0,
+          "quantityMt": 29938.38
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 54000000.0,
+          "quantityMt": 31819.45
+        }
+      ],
+      "hs4": "0804",
+      "hs6Examples": [
+        "08045020"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Ratnagiri (MH)",
+        "Gir Somnath (GJ)",
+        "Lucknow (UP)",
+        "Chittoor (AP)"
+      ],
+      "giTags": [
+        "Ratnagiri Alphonso",
+        "Gir Kesar Mango",
+        "Malihabad Dussehri",
+        "Banganapalle Mango"
+      ],
+      "peakSeason": "Apr–Jul",
+      "spsNote": "APEDA MangoNet registration; Vapor Heat Treatment (VHT), hot-water dip, or irradiation mandatory for US/Japan/EU fruit-fly clearance.",
+      "rodtepNote": "Eligible under HS 08045020 (fresh mangoes).",
+      "enrichmentLevel": "commodity",
+      "desc": "High-realization seasonal fresh mangoes led by GI-tagged Alphonso, Kesar, and Banganapalle varieties across Gulf, UK, and US markets."
+    },
+    {
+      "id": 30,
+      "name": "Cashew shell liquid (CNSL)",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 26760000.0,
+      "quantity": 38648.74,
+      "yoyGrowthPct": 271.67,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 9310000.0,
+          "quantityMt": 13222.27
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 7200000.0,
+          "quantityMt": 8497.61
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 26760000.0,
+          "quantityMt": 38648.74
+        }
+      ],
+      "hs4": "1302",
+      "hs6Examples": [
+        "13021919",
+        "13021990"
+      ],
+      "topStates": [
+        "Kerala",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "odopDistricts": [
+        "Kollam (KL)",
+        "Cuddalore (TN)",
+        "Dakshina Kannada (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "Industrial cardanol/CNSL shipment: requires MSDS, viscosity/moisture COA, and hazardous-cargo drum labeling.",
+      "rodtepNote": "Eligible under HS 130219 (cashew nutshell liquid).",
+      "enrichmentLevel": "commodity",
+      "desc": "Natural phenolic resin extracted from cashew shells for brake linings, friction dusts, marine coatings, and industrial polymers."
+    },
+    {
+      "id": 31,
+      "name": "Other Oil Cake/Solid Resdus",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 24950000.0,
+      "quantity": 163419.82,
+      "yoyGrowthPct": 651.51,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 32930000.0,
+          "quantityMt": 163010.9
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 3320000.0,
+          "quantityMt": 15163.62
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 24950000.0,
+          "quantityMt": 163419.82
+        }
+      ],
+      "hs4": "2306",
+      "hs6Examples": [
+        "230690",
+        "230400",
+        "230500"
+      ],
+      "topStates": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan",
+        "Maharashtra"
+      ],
+      "odopDistricts": [
+        "Indore (MP)",
+        "Rajkot (GJ)",
+        "Kota (RJ)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Non-GMO certification, aflatoxin/mycotoxin limits, Salmonella-free animal-feed lab certificates, and moisture <12%.",
+      "rodtepNote": "Eligible under Chapter 23 oilcake and deoiled meal subheadings.",
+      "enrichmentLevel": "commodity",
+      "desc": "Protein-rich deoiled meals and solid oilseed residues supplying poultry, cattle, and aquaculture feed mills across Asia."
+    },
+    {
+      "id": 32,
+      "name": "Cashew Nuts Roasted/Value Added",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 24620000.0,
+      "quantity": 3001.82,
+      "yoyGrowthPct": 3.62,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 22790000.0,
+          "quantityMt": 2548.12
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 23760000.0,
+          "quantityMt": 3019.57
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 24620000.0,
+          "quantityMt": 3001.82
+        }
+      ],
+      "hs4": "2008",
+      "hs6Examples": [
+        "20081910"
+      ],
+      "topStates": [
+        "Kerala",
+        "Maharashtra",
+        "Karnataka",
+        "Goa"
+      ],
+      "odopDistricts": [
+        "Kollam (KL)",
+        "Dakshina Kannada (KA)",
+        "Sindhudurg (MH)"
+      ],
+      "giTags": [
+        "Goan Cashew (Kaju)"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "FSSAI export license, HACCP/BRC compliance, peroxide stability, and tree-nut allergen labeling.",
+      "rodtepNote": "Eligible under HS 20081910 (roasted/salted value-added cashew nuts).",
+      "enrichmentLevel": "commodity",
+      "desc": "Higher-realization roasted, salted, and flavored cashew kernels processed in Kollam, Mangaluru, and Goa hubs."
+    },
+    {
+      "id": 33,
+      "name": "Other Cereals",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 23490000.0,
+      "quantity": 24240.55,
+      "yoyGrowthPct": 41.76,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 17970000.0,
+          "quantityMt": 22777.8
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 16570000.0,
+          "quantityMt": 19672.81
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 23490000.0,
+          "quantityMt": 24240.55
+        }
+      ],
+      "hs4": "1008",
+      "hs6Examples": [
+        "100829",
+        "100790"
+      ],
+      "topStates": [
+        "Rajasthan",
+        "Karnataka",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Barmer (RJ)",
+        "Alwar (RJ)",
+        "Mandya (KA)"
+      ],
+      "giTags": [],
+      "peakSeason": "Nov–Apr",
+      "spsNote": "Phytosanitary certificate, purity/foreign-matter screening, and aflatoxin clearance.",
+      "rodtepNote": "Eligible under HS 1007 / 1008 (sorghum, pearl millet, finger millet).",
+      "enrichmentLevel": "commodity",
+      "desc": "Nutri-cereals including bajra (pearl millet), jowar, and ragi experiencing rising global health-food demand."
+    },
+    {
+      "id": 34,
+      "name": "ALBUMIN(Eggs & Milk)",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 22940000.0,
+      "quantity": 3575.39,
+      "yoyGrowthPct": 25.08,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 20930000.0,
+          "quantityMt": 2038.98
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 18340000.0,
+          "quantityMt": 2666.93
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 22940000.0,
+          "quantityMt": 3575.39
+        }
+      ],
+      "hs4": "3502",
+      "hs6Examples": [
+        "35021100",
+        "35022000"
+      ],
+      "topStates": [
+        "Tamil Nadu",
+        "Telangana",
+        "Maharashtra",
+        "Andhra Pradesh"
+      ],
+      "odopDistricts": [
+        "Namakkal (TN)",
+        "Hyderabad (TS)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "EIC-approved egg/dairy processing plant, Salmonella and Enterobacteriaceae testing, and veterinary health certificate.",
+      "rodtepNote": "Eligible under HS 350211 (dried egg albumin) and 350220 (milk albumin).",
+      "enrichmentLevel": "commodity",
+      "desc": "Spray-dried egg white and milk albumin protein powders serving global bakery, confectionery, and sports-nutrition buyers."
+    },
+    {
+      "id": 35,
+      "name": "Casein",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 18450000.0,
+      "quantity": 2739.99,
+      "yoyGrowthPct": -13.5,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 18220000.0,
+          "quantityMt": 2044.34
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 21330000.0,
+          "quantityMt": 2931.12
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 18450000.0,
+          "quantityMt": 2739.99
+        }
+      ],
+      "hs4": "3501",
+      "hs6Examples": [
+        "35011000",
+        "35019000"
+      ],
+      "topStates": [
+        "Gujarat",
+        "Maharashtra",
+        "Punjab",
+        "Uttar Pradesh"
+      ],
+      "odopDistricts": [
+        "Anand (GJ)",
+        "Mehsana (GJ)",
+        "Pune (MH)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "EIC-registered dairy plant, heavy-metal and antibiotic-residue testing, and food/industrial-grade COA.",
+      "rodtepNote": "Eligible under HS 35011000 (casein and caseinates).",
+      "enrichmentLevel": "commodity",
+      "desc": "High-purity milk protein casein manufactured in India's Gujarat–Maharashtra–Punjab dairy belt for US and European buyers."
+    },
+    {
+      "id": 36,
+      "name": "Others (Betel Leaves & Nuts)",
+      "category": "other",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 17020000.0,
+      "quantity": 3947.23,
+      "yoyGrowthPct": -7.25,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 53530000.0,
+          "quantityMt": 12256.93
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 18350000.0,
+          "quantityMt": 3990.5
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 17020000.0,
+          "quantityMt": 3947.23
+        }
+      ],
+      "hs4": "1404",
+      "hs6Examples": [
+        "14049040",
+        "08028010"
+      ],
+      "topStates": [
+        "West Bengal",
+        "Karnataka",
+        "Assam",
+        "Uttar Pradesh",
+        "Kerala"
+      ],
+      "odopDistricts": [
+        "Purba Medinipur (WB)",
+        "Varanasi (UP)",
+        "Shimoga (KA)"
+      ],
+      "giTags": [
+        "Banarasi Paan",
+        "Magahi Paan",
+        "Tirur Betel Leaf",
+        "Sirsi Supari"
+      ],
+      "peakSeason": "Year-round",
+      "spsNote": "Strict EU/UK Salmonella and pesticide MRL lab clearance mandatory for fresh betel leaves alongside phytosanitary inspection.",
+      "rodtepNote": "Check HS 14049040 (betel leaves) and 080280 (areca nuts) on Indian Trade Portal.",
+      "enrichmentLevel": "commodity",
+      "desc": "Specialty horticultural exports led by GI-tagged Indian betel leaves and graded areca nuts shipped to UK, Gulf, and South Asian markets."
+    },
+    {
+      "id": 37,
+      "name": "Wheat",
+      "category": "cereals",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 10290000.0,
+      "quantity": 31185.23,
+      "yoyGrowthPct": 406.9,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 56660000.0,
+          "quantityMt": 188287.99
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 2030000.0,
+          "quantityMt": 3566.86
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 10290000.0,
+          "quantityMt": 31185.23
+        }
+      ],
+      "hs4": "1001",
+      "hs6Examples": [
+        "10019910"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Punjab",
+        "Haryana",
+        "Rajasthan"
+      ],
+      "odopDistricts": [
+        "Sehore (MP)",
+        "Kota (RJ)",
+        "Ludhiana (PB)"
+      ],
+      "giTags": [
+        "Sharbati Wheat (MP)",
+        "Bhalia Wheat (GJ)"
+      ],
+      "peakSeason": "Apr–Jul",
+      "spsNote": "Phytosanitary certificate and Karnal-bunt declaration; check DGFT export policy authorization.",
+      "rodtepNote": "Subject to active DGFT wheat export policy restrictions.",
+      "enrichmentLevel": "commodity",
+      "desc": "Milling and durum wheat exports primarily executed through government-authorized food-security shipments to partner nations."
+    },
+    {
+      "id": 38,
+      "name": "Walnuts",
+      "category": "pulses-and-oilseeds",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 8470000.0,
+      "quantity": 1139.03,
+      "yoyGrowthPct": 8.04,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 2410000.0,
+          "quantityMt": 638.07
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 7840000.0,
+          "quantityMt": 2134.2
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 8470000.0,
+          "quantityMt": 1139.03
+        }
+      ],
+      "hs4": "0802",
+      "hs6Examples": [
+        "08023200"
+      ],
+      "topStates": [
+        "Jammu & Kashmir",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "odopDistricts": [
+        "Kupwara (J&K)",
+        "Anantnag (J&K)",
+        "Shopian (J&K)"
+      ],
+      "giTags": [
+        "Kashmir Walnut"
+      ],
+      "peakSeason": "Oct–Feb",
+      "spsNote": "Aflatoxin testing, moisture control (<5%), and vacuum-packed kernel grading.",
+      "rodtepNote": "Eligible under HS 08023200.",
+      "enrichmentLevel": "commodity",
+      "desc": "Organic-by-default Himalayan walnut kernels harvested in Jammu & Kashmir and exported to Europe and the Middle East."
+    },
+    {
+      "id": 39,
+      "name": "Processed Meat",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 1430000.0,
+      "quantity": 323.84,
+      "yoyGrowthPct": 27.68,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 2480000.0,
+          "quantityMt": 813.72
+        },
+        {
+          "year": "2024-25",
+          "valueUsd": 1120000.0,
+          "quantityMt": 226.5
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 1430000.0,
+          "quantityMt": 323.84
+        }
+      ],
+      "hs4": "1602",
+      "hs6Examples": [
+        "16025000",
+        "16023200"
+      ],
+      "topStates": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Telangana",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Thane (MH)",
+        "Aligarh (UP)",
+        "Hyderabad (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered processing plant, HACCP/ISO 22000, veterinary and Halal certification, and validated cold chain.",
+      "rodtepNote": "Eligible under Chapter 16 prepared and preserved meat lines.",
+      "enrichmentLevel": "commodity",
+      "desc": "Value-added cooked, marinated, and ready-to-cook meat preparations exported from APEDA-approved facilities."
+    },
+    {
+      "id": 40,
+      "name": "Other Meat",
+      "category": "animal-products",
+      "year": 2026,
+      "financialYear": "2025-26",
+      "value": 0.0,
+      "quantity": 0.21,
+      "yoyGrowthPct": -100.0,
+      "history": [
+        {
+          "year": "2023-24",
+          "valueUsd": 820000.0,
+          "quantityMt": 223.68
+        },
+        {
+          "year": "2025-26",
+          "valueUsd": 0.0,
+          "quantityMt": 0.21
+        }
+      ],
+      "hs4": "0208",
+      "hs6Examples": [
+        "02089090",
+        "02062900"
+      ],
+      "topStates": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Telangana",
+        "Punjab"
+      ],
+      "odopDistricts": [
+        "Aligarh (UP)",
+        "Aurangabad (MH)",
+        "Ranga Reddy (TS)"
+      ],
+      "giTags": [],
+      "peakSeason": "Year-round",
+      "spsNote": "APEDA-registered abattoir, veterinary health certificate, and destination sanitary import permit.",
+      "rodtepNote": "Check applicable Chapter 02 tariff lines on Indian Trade Portal.",
+      "enrichmentLevel": "commodity",
+      "desc": "Specialty meat cuts and edible offals exported under APEDA veterinary compliance to MENA and Southeast Asian destinations."
+    }
+  ],
+  "graph": {
+    "yearly": {
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "values": [
+        24468120000.0,
+        27115170000.0,
+        27891210000.0
+      ]
+    },
+    "category": {
+      "labels": [
+        "Cereals",
+        "Processed Foods",
+        "Animal Products",
+        "Pulses And Oilseeds",
+        "Fruits",
+        "Vegetables",
+        "Floriculture",
+        "Other"
+      ],
+      "values": [
+        12007480000.0,
+        5966800000.0,
+        5726190000.0,
+        2010390000.0,
+        1144670000.0,
+        760400000.0,
+        258260000.0,
+        17020000.0
+      ]
+    },
+    "countries": {
+      "labels": [
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Vietnam",
+        "United States",
+        "Malaysia"
+      ],
+      "values": [
+        2593560000.0,
+        1809130000.0,
+        1643320000.0,
+        1528000000.0,
+        1322820000.0
+      ]
+    }
+  },
+  "countries": [
+    {
+      "country": "United Arab Emirates",
+      "value": 2593560000.0,
+      "sharePct": 8.97
+    },
+    {
+      "country": "Saudi Arabia",
+      "value": 1809130000.0,
+      "sharePct": 6.26
+    },
+    {
+      "country": "Vietnam",
+      "value": 1643320000.0,
+      "sharePct": 5.69
+    },
+    {
+      "country": "United States",
+      "value": 1528000000.0,
+      "sharePct": 5.29
+    },
+    {
+      "country": "Malaysia",
+      "value": 1322820000.0,
+      "sharePct": 4.58
+    }
+  ],
+  "meta": {
+    "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
+    "countrySource": "https://agriexchange.apeda.gov.in/India/ExportAnalyticalReport/Index",
+    "updatedAt": "2026-12-06T16:49:57Z",
+    "usedFallback": false,
+    "recordCount": 40,
+    "financialYears": [
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "latestFinancialYear": "2025-26",
+    "latestYear": 2026,
+    "multiYearAvailable": true,
+    "countryDataAvailable": true,
+    "usdInrRate": 88.47,
+    "usdInrSource": "apeda-implied",
+    "yoyBaseFloorUsd": 50000000.0,
+    "taxonomyVersion": 2,
+    "enrichmentLoaded": true,
+    "enrichedCommodityCount": 40,
+    "boards": {
+      "APEDA": {
+        "available": true,
+        "mode": "live-html",
+        "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
+        "recordCount": 40
+      }
+    },
+    "schemaVersion": 3
+  }
+}

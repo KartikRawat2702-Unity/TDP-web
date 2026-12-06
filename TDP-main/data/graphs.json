@@ -1,0 +1,85 @@
+{
+  "graph": {
+    "yearly": {
+      "years": [
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "values": [
+        24468120000.0,
+        27115170000.0,
+        27891210000.0
+      ]
+    },
+    "category": {
+      "labels": [
+        "Cereals",
+        "Processed Foods",
+        "Animal Products",
+        "Pulses And Oilseeds",
+        "Fruits",
+        "Vegetables",
+        "Floriculture",
+        "Other"
+      ],
+      "values": [
+        12007480000.0,
+        5966800000.0,
+        5726190000.0,
+        2010390000.0,
+        1144670000.0,
+        760400000.0,
+        258260000.0,
+        17020000.0
+      ]
+    },
+    "countries": {
+      "labels": [
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Vietnam",
+        "United States",
+        "Malaysia"
+      ],
+      "values": [
+        2593560000.0,
+        1809130000.0,
+        1643320000.0,
+        1528000000.0,
+        1322820000.0
+      ]
+    }
+  },
+  "meta": {
+    "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
+    "countrySource": "https://agriexchange.apeda.gov.in/India/ExportAnalyticalReport/Index",
+    "updatedAt": "2026-12-06T16:49:57Z",
+    "usedFallback": false,
+    "recordCount": 40,
+    "financialYears": [
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "latestFinancialYear": "2025-26",
+    "latestYear": 2026,
+    "multiYearAvailable": true,
+    "countryDataAvailable": true,
+    "usdInrRate": 88.47,
+    "usdInrSource": "apeda-implied",
+    "yoyBaseFloorUsd": 50000000.0,
+    "taxonomyVersion": 2,
+    "enrichmentLoaded": true,
+    "enrichedCommodityCount": 40,
+    "boards": {
+      "APEDA": {
+        "available": true,
+        "mode": "live-html",
+        "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
+        "recordCount": 40
+      }
+    },
+    "schemaVersion": 3
+  }
+}
