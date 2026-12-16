@@ -52,7 +52,35 @@
       "spsNote": "Phytosanitary certificate required; monitor moisture, broken-grain %, and importing-country pesticide MRLs.",
       "rodtepNote": "Eligible under ITC(HS) 1006 subject to active DGFT export policy notifications.",
       "enrichmentLevel": "commodity",
-      "desc": "India's largest agricultural export by physical tonnage, anchoring staple grain supply across West Africa, South Asia, and the Middle East."
+      "desc": "India's largest agricultural export by physical tonnage, anchoring staple grain supply across West Africa, South Asia, and the Middle East.",
+      "valueInrCr": 51892.3,
+      "topDestinations": [
+        {
+          "country": "Benin",
+          "value": 672310000.0,
+          "sharePct": 11.46
+        },
+        {
+          "country": "Bangladesh",
+          "value": 544920000.0,
+          "sharePct": 9.29
+        },
+        {
+          "country": "Guinea",
+          "value": 387720000.0,
+          "sharePct": 6.61
+        },
+        {
+          "country": "Togo",
+          "value": 385900000.0,
+          "sharePct": 6.58
+        },
+        {
+          "country": "Cote d'Ivoire",
+          "value": 316260000.0,
+          "sharePct": 5.39
+        }
+      ]
     },
     {
       "id": 2,
@@ -103,7 +131,35 @@
       "spsNote": "Strict EU/UK MRL screening (Tricyclazole, Thiamethoxam) and APEDA Basmati export registration required.",
       "rodtepNote": "Eligible under HS 10063020; verify current RoDTEP cap and MEP notifications on DGFT.",
       "enrichmentLevel": "commodity",
-      "desc": "Premium extra-long-grain aromatic rice commanding India's highest cereal export realization across Saudi Arabia, Iran, Iraq, and Western retail markets."
+      "desc": "Premium extra-long-grain aromatic rice commanding India's highest cereal export realization across Saudi Arabia, Iran, Iraq, and Western retail markets.",
+      "valueInrCr": 50138.3,
+      "topDestinations": [
+        {
+          "country": "Saudi Arabia",
+          "value": 942990000.0,
+          "sharePct": 16.62
+        },
+        {
+          "country": "Iran",
+          "value": 789930000.0,
+          "sharePct": 13.92
+        },
+        {
+          "country": "Iraq",
+          "value": 634070000.0,
+          "sharePct": 11.18
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 464170000.0,
+          "sharePct": 8.18
+        },
+        {
+          "country": "Yemen",
+          "value": 323200000.0,
+          "sharePct": 5.7
+        }
+      ]
     },
     {
       "id": 3,
@@ -152,7 +208,35 @@
       "spsNote": "Mandatory APEDA-registered integrated abattoir, veterinary health certificate, Halal certification, and FMD-free protocols.",
       "rodtepNote": "Eligible under HS 02023000 (boneless frozen bovine meat).",
       "enrichmentLevel": "commodity",
-      "desc": "Export-grade boneless frozen buffalo meat processed in APEDA-approved plants, led by demand from Vietnam, Malaysia, Egypt, and Iraq."
+      "desc": "Export-grade boneless frozen buffalo meat processed in APEDA-approved plants, led by demand from Vietnam, Malaysia, Egypt, and Iraq.",
+      "valueInrCr": 45198.2,
+      "topDestinations": [
+        {
+          "country": "Vietnam",
+          "value": 933930000.0,
+          "sharePct": 18.32
+        },
+        {
+          "country": "Egypt",
+          "value": 724980000.0,
+          "sharePct": 14.22
+        },
+        {
+          "country": "Malaysia",
+          "value": 654050000.0,
+          "sharePct": 12.83
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 444240000.0,
+          "sharePct": 8.71
+        },
+        {
+          "country": "Saudi Arabia",
+          "value": 359300000.0,
+          "sharePct": 7.05
+        }
+      ]
     },
     {
       "id": 4,
@@ -200,7 +284,35 @@
       "spsNote": "FSSAI export license, nutritional & allergen labeling, and destination food-additive clearance required.",
       "rodtepNote": "Eligible across most HS 210690 food preparation subheadings.",
       "enrichmentLevel": "commodity",
-      "desc": "Value-added ready-to-eat culinary mixes, protein concentrates, and ethnic food preparations serving global retail and diaspora shelves."
+      "desc": "Value-added ready-to-eat culinary mixes, protein concentrates, and ethnic food preparations serving global retail and diaspora shelves.",
+      "valueInrCr": 13196.6,
+      "topDestinations": [
+        {
+          "country": "United States",
+          "value": 265570000.0,
+          "sharePct": 17.78
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 192640000.0,
+          "sharePct": 12.9
+        },
+        {
+          "country": "Malaysia",
+          "value": 100250000.0,
+          "sharePct": 6.71
+        },
+        {
+          "country": "United Kingdom",
+          "value": 96880000.0,
+          "sharePct": 6.49
+        },
+        {
+          "country": "Australia",
+          "value": 84570000.0,
+          "sharePct": 5.66
+        }
+      ]
     },
     {
       "id": 5,
@@ -251,7 +363,35 @@
       "spsNote": "FSSAI + HACCP/ISO 22000 plant compliance, shelf-life stability, and trans-fat/allergen disclosures.",
       "rodtepNote": "Eligible under Chapter 19 (biscuits, malt extracts, pasta, and breakfast cereals).",
       "enrichmentLevel": "commodity",
-      "desc": "Packaged biscuits, malt-based foods, pasta, and extruded cereal snacks generating steady high-margin FMCG export growth."
+      "desc": "Packaged biscuits, malt-based foods, pasta, and extruded cereal snacks generating steady high-margin FMCG export growth.",
+      "valueInrCr": 8893.6,
+      "topDestinations": [
+        {
+          "country": "United States",
+          "value": 136470000.0,
+          "sharePct": 13.55
+        },
+        {
+          "country": "United Arab Emirates",
+          "value": 84890000.0,
+          "sharePct": 8.43
+        },
+        {
+          "country": "United Kingdom",
+          "value": 62680000.0,
+          "sharePct": 6.23
+        },
+        {
+          "country": "Nepal",
+          "value": 47920000.0,
+          "sharePct": 4.76
+        },
+        {
+          "country": "Canada",
+          "value": 45560000.0,
+          "sharePct": 4.52
+        }
+      ]
     },
     {
       "id": 6,
@@ -830,7 +970,7 @@
         {
           "year": "2024-25",
           "valueUsd": 365150000.0,
-          "quantityMt": 912702.02
+          "quantityMt": 912702.01
         },
         {
           "year": "2025-26",
@@ -2022,7 +2162,7 @@
   "meta": {
     "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
     "countrySource": "https://agriexchange.apeda.gov.in/India/ExportAnalyticalReport/Index",
-    "updatedAt": "2026-12-15T17:29:44Z",
+    "updatedAt": "2026-12-16T08:15:51Z",
     "usedFallback": false,
     "recordCount": 40,
     "financialYears": [
