@@ -1,31 +1,58 @@
 {
-  "countries": [],
+  "countries": [
+    {
+      "country": "United Arab Emirates",
+      "value": 2593560000.0,
+      "sharePct": 8.97
+    },
+    {
+      "country": "Saudi Arabia",
+      "value": 1809130000.0,
+      "sharePct": 6.26
+    },
+    {
+      "country": "Vietnam",
+      "value": 1643320000.0,
+      "sharePct": 5.69
+    },
+    {
+      "country": "United States",
+      "value": 1528000000.0,
+      "sharePct": 5.29
+    },
+    {
+      "country": "Malaysia",
+      "value": 1322820000.0,
+      "sharePct": 4.58
+    }
+  ],
   "meta": {
     "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
     "countrySource": "https://agriexchange.apeda.gov.in/India/ExportAnalyticalReport/Index",
-    "updatedAt": "2026-12-23T04:05:10Z",
-    "usedFallback": true,
-    "recordCount": 10,
+    "updatedAt": "2026-12-23T12:51:30Z",
+    "usedFallback": false,
+    "recordCount": 40,
     "financialYears": [
+      "2023-24",
       "2024-25",
       "2025-26"
     ],
     "latestFinancialYear": "2025-26",
     "latestYear": 2026,
     "multiYearAvailable": true,
-    "countryDataAvailable": false,
-    "usdInrRate": 85.5,
-    "usdInrSource": "default-reference",
+    "countryDataAvailable": true,
+    "usdInrRate": 88.47,
+    "usdInrSource": "apeda-implied",
     "yoyBaseFloorUsd": 50000000.0,
     "taxonomyVersion": 2,
     "enrichmentLoaded": true,
-    "enrichedCommodityCount": 10,
+    "enrichedCommodityCount": 40,
     "boards": {
       "APEDA": {
-        "available": false,
-        "mode": "fallback",
+        "available": true,
+        "mode": "live-html",
         "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
-        "recordCount": 10
+        "recordCount": 40
       }
     },
     "schemaVersion": 3

@@ -1,36 +1,37 @@
 {
-  "totalExport": 21884200000.0,
+  "totalExport": 27891210000.0,
   "topProduct": "Non Basmati Rice",
-  "topDestination": "Unavailable",
-  "fastestGrowing": "Buffalo Meat",
-  "fastestGrowingYoY": 36.7,
+  "topDestination": "United Arab Emirates",
+  "fastestGrowing": "Egg and Live Birds (Poultry)",
+  "fastestGrowingYoY": 120.89,
   "financialYear": "2025-26",
   "meta": {
     "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
     "countrySource": "https://agriexchange.apeda.gov.in/India/ExportAnalyticalReport/Index",
-    "updatedAt": "2026-12-23T04:05:10Z",
-    "usedFallback": true,
-    "recordCount": 10,
+    "updatedAt": "2026-12-23T12:51:30Z",
+    "usedFallback": false,
+    "recordCount": 40,
     "financialYears": [
+      "2023-24",
       "2024-25",
       "2025-26"
     ],
     "latestFinancialYear": "2025-26",
     "latestYear": 2026,
     "multiYearAvailable": true,
-    "countryDataAvailable": false,
-    "usdInrRate": 85.5,
-    "usdInrSource": "default-reference",
+    "countryDataAvailable": true,
+    "usdInrRate": 88.47,
+    "usdInrSource": "apeda-implied",
     "yoyBaseFloorUsd": 50000000.0,
     "taxonomyVersion": 2,
     "enrichmentLoaded": true,
-    "enrichedCommodityCount": 10,
+    "enrichedCommodityCount": 40,
     "boards": {
       "APEDA": {
-        "available": false,
-        "mode": "fallback",
+        "available": true,
+        "mode": "live-html",
         "source": "https://agriexchange.apeda.gov.in/India/ExportSummery/Index",
-        "recordCount": 10
+        "recordCount": 40
       }
     },
     "schemaVersion": 3
